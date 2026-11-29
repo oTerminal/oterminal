@@ -1,0 +1,1781 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="369" height="312" viewBox="0 0 369 312">
+<style>
+text{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre;fill:#8b8fa3}
+g{visibility:hidden;animation:f 6s linear infinite}
+@keyframes f{0%{visibility:visible}1.1111%,100%{visibility:hidden}}
+</style>
+<g style="animation-delay:-6.0000s">
+<text x="0" y="98" xml:space="preserve">        $$$$@@@@@@@@@@@@@@@@@@@@$$$$</text>
+<text x="0" y="112" xml:space="preserve">    #$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$#</text>
+<text x="0" y="126" xml:space="preserve">  *#########$$$$$$$$$$$$$$$$$$$$#########*</text>
+<text x="0" y="140" xml:space="preserve"> !!******##########################******!!</text>
+<text x="0" y="154" xml:space="preserve"> ==!!!!!****************************!!!!!==</text>
+<text x="0" y="168" xml:space="preserve"> ;===!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!===;</text>
+<text x="0" y="182" xml:space="preserve"> ~~:;;;;;;;======================;;;;;;;:~~</text>
+<text x="0" y="196" xml:space="preserve">  ,-~~~~~::::::::::::::::::::::::::~~~~~-,</text>
+<text x="0" y="210" xml:space="preserve">     .,,,--------------------------,,,.</text>
+<text x="0" y="224" xml:space="preserve">              ................</text>
+</g>
+<g style="animation-delay:-5.9333s">
+<text x="0" y="70" xml:space="preserve">                 @@@@@@@@@@@@@$$</text>
+<text x="0" y="84" xml:space="preserve">         $$$$$@$@@@$@@@@@@@$$$$$$$$$$$</text>
+<text x="0" y="98" xml:space="preserve">      $$$$$$$$$$$$$$$$$$$$$$$$$$$##$####</text>
+<text x="0" y="112" xml:space="preserve">   #################################******</text>
+<text x="0" y="126" xml:space="preserve">  !****************************!!!!!!!!!!==</text>
+<text x="0" y="140" xml:space="preserve"> ===!!!!!!!*!!!!!*****!!!!!!!!!!!!!!!=!==;;</text>
+<text x="0" y="154" xml:space="preserve"> ;;=======!!======================;;;;;;;;:</text>
+<text x="0" y="168" xml:space="preserve"> ::;;;;;;;;;;;;;;;;::::::::::::::::::::~~~</text>
+<text x="0" y="182" xml:space="preserve"> -~~~~~~~~~~~~~~~~~~~~~~~~~----------,,,.</text>
+<text x="0" y="196" xml:space="preserve">   ,.,,,,,,,,,,,,,,,,,,,,,,.......</text>
+</g>
+<g style="animation-delay:-5.8667s">
+<text x="0" y="56" xml:space="preserve">               $@@@@@@@@@@@@@@@@$$</text>
+<text x="0" y="70" xml:space="preserve">          $$$$$$$$$$$$$$$$$$$$$$$$$$$$</text>
+<text x="0" y="84" xml:space="preserve">      #$$$$$$$##########################</text>
+<text x="0" y="98" xml:space="preserve">    ##########***#***************!***!!*!</text>
+<text x="0" y="112" xml:space="preserve">   **********!!!!!********!!!!!!!!!!!=====</text>
+<text x="0" y="126" xml:space="preserve"> =!!!*!*!!!!!!!!!!======!==========;;==;=;</text>
+<text x="0" y="140" xml:space="preserve"> =!==========;;===;;;;;;;;;;::::::::::::::</text>
+<text x="0" y="154" xml:space="preserve"> ;;;;;;;;::;;:::::::::~~~~~~~~------------</text>
+<text x="0" y="168" xml:space="preserve"> ~:~:::~~~~~-~~----,,,,--,,,,,,,.........</text>
+<text x="0" y="182" xml:space="preserve">  ------,,,,,......=!!!!;:,.</text>
+<text x="0" y="196" xml:space="preserve">   ....         .,-::;::~,..</text>
+</g>
+<g style="animation-delay:-5.8000s">
+<text x="0" y="42" xml:space="preserve">               $@@@@@@@@@@@@$$$$$</text>
+<text x="0" y="56" xml:space="preserve">          $$$$$$$$$$$$$$$$$$####$$###</text>
+<text x="0" y="70" xml:space="preserve">       ###################*****#*****#*</text>
+<text x="0" y="84" xml:space="preserve">     ######*#******************!!!!!!!!!</text>
+<text x="0" y="98" xml:space="preserve">   **********!*!!*!!!!!!!!!!!!=====!!====</text>
+<text x="0" y="112" xml:space="preserve">  !!!!!!!!!!!!!========;;;;;;;;;;;;;;;;;;:</text>
+<text x="0" y="126" xml:space="preserve"> ==!========;;;;;;::::::::::~~~~~~:~~~::::</text>
+<text x="0" y="140" xml:space="preserve"> ====;;;;;:::::~:~~~~----------,,,,,--,--</text>
+<text x="0" y="154" xml:space="preserve"> ;:;::::~~~~-~--,,,,,,...;,...       ....</text>
+<text x="0" y="168" xml:space="preserve"> ~~~~~---,,,,....~=#$$$#!;-..</text>
+<text x="0" y="182" xml:space="preserve">  --,,.,..      .-;=!**!!;~..</text>
+<text x="0" y="196" xml:space="preserve">   ...          .-:;=!!=;~-..</text>
+<text x="0" y="210" xml:space="preserve">                .,-~~~~-,.</text>
+</g>
+<g style="animation-delay:-5.7333s">
+<text x="0" y="28" xml:space="preserve">                $@@@@@@@@@@$$$$</text>
+<text x="0" y="42" xml:space="preserve">           $$$$$$$$$$$$$$$$$$####$$</text>
+<text x="0" y="56" xml:space="preserve">        $$$#$#########***************#</text>
+<text x="0" y="70" xml:space="preserve">      #####*#***********!*!*!!!!!!!!!!!</text>
+<text x="0" y="84" xml:space="preserve">    **********!!*!!!!!!!!!=========!====</text>
+<text x="0" y="98" xml:space="preserve">   **!!!!!!!!!======;;;;;;;;;;;::;;;;;;;</text>
+<text x="0" y="112" xml:space="preserve">  !!!=!=====;;;;;:::::~~~~~~~~~~~~~~~::::</text>
+<text x="0" y="126" xml:space="preserve"> =====;=;;:;::~:~~~-----,,,,,,,,,,,,---~~</text>
+<text x="0" y="140" xml:space="preserve"> =;;;;;::~:~~~-,,,,...    ..--,.......,,</text>
+<text x="0" y="154" xml:space="preserve"> :::::~~~---,....     **!;..,.       ...</text>
+<text x="0" y="168" xml:space="preserve"> ~~~~---,,...-:;.~!#$@$#*=-..</text>
+<text x="0" y="182" xml:space="preserve">  --,,...       .-;*#$#*!=~,...</text>
+<text x="0" y="196" xml:space="preserve">   ....        ..-:==!!*!=:-,..</text>
+<text x="0" y="210" xml:space="preserve">               .,-:;====;~-..</text>
+<text x="0" y="224" xml:space="preserve">               ..,,--,,.</text>
+</g>
+<g style="animation-delay:-5.6667s">
+<text x="0" y="14" xml:space="preserve">                    @@@@@@</text>
+<text x="0" y="28" xml:space="preserve">             $$$$$$$$$$$$$$$$$$$</text>
+<text x="0" y="42" xml:space="preserve">         $$$$$$##########**########</text>
+<text x="0" y="56" xml:space="preserve">       #######********!**!!!!!!!!!***</text>
+<text x="0" y="70" xml:space="preserve">     ###*****!!!**!!!!!!!!!!!!!=!===!!</text>
+<text x="0" y="84" xml:space="preserve">    ****!!!!!!!=====;;;;;;;;;;;;;=;====</text>
+<text x="0" y="98" xml:space="preserve">   !!!!!!!=====;;;;:::~~~~~~~~~~~::::;;;</text>
+<text x="0" y="112" xml:space="preserve">  =!!!====;;;:::~~------,,,,,,,,-,-~~~::</text>
+<text x="0" y="126" xml:space="preserve"> ;====;;;:::~~----,..      ....,,..,,-~~</text>
+<text x="0" y="140" xml:space="preserve"> ;;;;:::~~---,,..         .....   ...,,</text>
+<text x="0" y="154" xml:space="preserve"> :::::~~~-,,,....       =;...       ..,</text>
+<text x="0" y="168" xml:space="preserve"> ~~~~~--,,...--..~!##$$#*=-....     .</text>
+<text x="0" y="182" xml:space="preserve">  ----,,..    ...~=*#$$$*!;~,....</text>
+<text x="0" y="196" xml:space="preserve">   ,,,,..     ...~;!*##**!;:~-,..</text>
+<text x="0" y="210" xml:space="preserve">    ....     ...-~;=!!*!!=;~-,.</text>
+<text x="0" y="224" xml:space="preserve">             ..,-~::;;:;:~,.</text>
+<text x="0" y="238" xml:space="preserve">               ......</text>
+</g>
+<g style="animation-delay:-5.6000s">
+<text x="0" y="14" xml:space="preserve">                 @@@@@@@@@@</text>
+<text x="0" y="28" xml:space="preserve">            $$$$$$$$$$$###$$#$$$</text>
+<text x="0" y="42" xml:space="preserve">         $$$######**************###</text>
+<text x="0" y="56" xml:space="preserve">      #####*******!!**!!!!!!!!!!!!!*</text>
+<text x="0" y="70" xml:space="preserve">     *#***!*!!*!!!!!======;;=====!!=!!</text>
+<text x="0" y="84" xml:space="preserve">    **!!*!!!!====;;;;::::::::::;:;;;==</text>
+<text x="0" y="98" xml:space="preserve">   !!!!!!====;;;::~~~~--------~-~~::;;;</text>
+<text x="0" y="112" xml:space="preserve">  ==!!===;;;::~~---,............,--~~:;</text>
+<text x="0" y="126" xml:space="preserve">  ====;;;::~~--,...             ..,,-~~</text>
+<text x="0" y="140" xml:space="preserve"> ;;;;::::~~--,..          ..      ..,--</text>
+<text x="0" y="154" xml:space="preserve"> :;:::~~~-,,....         :...    ...,,</text>
+<text x="0" y="168" xml:space="preserve">  ::~~~--,,. ....:    ***!~........,,,</text>
+<text x="0" y="182" xml:space="preserve">  ~~~---,,... ...~=*$$@@#*!:~-,,,,,.</text>
+<text x="0" y="196" xml:space="preserve">   ----,,,......-:=*#$$##*!=;:~-,,.</text>
+<text x="0" y="210" xml:space="preserve">    ,,,,,,,..,,-~:==!***!!!;:~~,.</text>
+<text x="0" y="224" xml:space="preserve">      .....,,,--~:;==!!!!=;~~,</text>
+<text x="0" y="238" xml:space="preserve">          ...,,---~~::~~-,</text>
+</g>
+<g style="animation-delay:-5.5333s">
+<text x="0" y="14" xml:space="preserve">                 @@@@@@@@@</text>
+<text x="0" y="28" xml:space="preserve">            $$$$$$$$$#####$#$$$</text>
+<text x="0" y="42" xml:space="preserve">         $$$#####**************###</text>
+<text x="0" y="56" xml:space="preserve">      ######*****!!*!!!!!!!!!!=!!!**</text>
+<text x="0" y="70" xml:space="preserve">     *#****!!**!!!=========;;====!=!!</text>
+<text x="0" y="84" xml:space="preserve">    **!!!!!!!==;;;;::~~~~~~~:::;;;====</text>
+<text x="0" y="98" xml:space="preserve">   !!!!!!===;;;:~~~--,,,,,,,--~~~::;==</text>
+<text x="0" y="112" xml:space="preserve">  =!!!===;;::~~~-,...        .,,-~~::;:</text>
+<text x="0" y="126" xml:space="preserve">  =====;;;::~-,,.              ..--~:::</text>
+<text x="0" y="140" xml:space="preserve">  ;;;;;;::~~,,.                ..,,-~~~</text>
+<text x="0" y="154" xml:space="preserve">  ;;;:::~~--,.            .......,---~</text>
+<text x="0" y="168" xml:space="preserve">  :::::~~--,.....       !!;,,,,,,-----</text>
+<text x="0" y="182" xml:space="preserve">  ~~~~~~~--,,...,:=*#$$$$*!;:~~~~---,</text>
+<text x="0" y="196" xml:space="preserve">   -~~~~----,,,-~;!*#$@@$#*!=;::~~-.</text>
+<text x="0" y="210" xml:space="preserve">    ,---------~~;=!**####**!=;;:-,</text>
+<text x="0" y="224" xml:space="preserve">      ,,----~~~:;;=!!!!!!*!=;:~,</text>
+<text x="0" y="238" xml:space="preserve">        .,,,--~~::;;====;;:~,</text>
+<text x="0" y="252" xml:space="preserve">             ..,,------,.</text>
+</g>
+<g style="animation-delay:-5.4667s">
+<text x="0" y="14" xml:space="preserve">                    @@@</text>
+<text x="0" y="28" xml:space="preserve">             $$$$$$$$$$$$$$$$$</text>
+<text x="0" y="42" xml:space="preserve">         $$$#####***********#####</text>
+<text x="0" y="56" xml:space="preserve">       #####****!!!!!!!!!!!!!!!!***</text>
+<text x="0" y="70" xml:space="preserve">     *##***!***!!!===========!!=!!!*</text>
+<text x="0" y="84" xml:space="preserve">    ******!!!!=;;;::~~~~~~~~:;;;==!=!</text>
+<text x="0" y="98" xml:space="preserve">   !!!*!!!!=;;::~~--,,...,,,-~:::;;===</text>
+<text x="0" y="112" xml:space="preserve">   !!!!!===;::~-,,.         .,--~::;==</text>
+<text x="0" y="126" xml:space="preserve">  ==!===;;;:~--..            ..--~::;;</text>
+<text x="0" y="140" xml:space="preserve">  =====;;::~-,,              ..,-~~:::~</text>
+<text x="0" y="154" xml:space="preserve">  ;;;;;;::~--,.           ,...,,-~~:::</text>
+<text x="0" y="168" xml:space="preserve">  :;;;;:::~~-,..,        ;;--~~~~~:::~</text>
+<text x="0" y="182" xml:space="preserve">   :::::::~~----~;=! !*###*!=;::::::~</text>
+<text x="0" y="196" xml:space="preserve">   ~~::::::~~~~~;=!*#$@@$$#*!==;;::~,</text>
+<text x="0" y="210" xml:space="preserve">    -~~~:::::::;=!**#$$$$##*!!=;;~-</text>
+<text x="0" y="224" xml:space="preserve">     .-~~~~:::;;==!!*******!!=;:~,</text>
+<text x="0" y="238" xml:space="preserve">       .,-~~~::;===!!!*!*!!=;~-</text>
+<text x="0" y="252" xml:space="preserve">          .,--~~::;;;;;;::-,</text>
+<text x="0" y="266" xml:space="preserve">                 ....</text>
+</g>
+<g style="animation-delay:-5.4000s">
+<text x="0" y="28" xml:space="preserve">              @@$$$$$$$$$$$$</text>
+<text x="0" y="42" xml:space="preserve">          $$$$$####*******######</text>
+<text x="0" y="56" xml:space="preserve">        ####*#***!**!!!!!!!!!**###</text>
+<text x="0" y="70" xml:space="preserve">      ###******!!!!========!!!!!!***</text>
+<text x="0" y="84" xml:space="preserve">     *****!!*!===;::~~~~~:::;===!!!!!</text>
+<text x="0" y="98" xml:space="preserve">    ****!!!==;;::~--,,,.,,--~::;;=!!!!</text>
+<text x="0" y="112" xml:space="preserve">   !!!!!!!=;;:~--,.        .,-~~;;====</text>
+<text x="0" y="126" xml:space="preserve">   =!!!===;::~-,.           .,-~::;===;</text>
+<text x="0" y="140" xml:space="preserve">   ======;;:~-,.            .,-~::;;;;;</text>
+<text x="0" y="154" xml:space="preserve">   =====;;::~-,.          ...,-~:;;;;;:</text>
+<text x="0" y="168" xml:space="preserve">   ;===;;;::~~-,,         :;~:::;;;;;;~</text>
+<text x="0" y="182" xml:space="preserve">   :;;;;;;;;::~:;;=    =***!!====;;;;:</text>
+<text x="0" y="196" xml:space="preserve">   -:;;;;;;;;;;=!!*##$$@$$##**!===;;:</text>
+<text x="0" y="210" xml:space="preserve">    -~::;;;;===!!*##$$@@$$##*!!!==:~</text>
+<text x="0" y="224" xml:space="preserve">     ,~::;;;===!!***###$##***!!=;:-</text>
+<text x="0" y="238" xml:space="preserve">       ,-~::;;==!!!!!!!!*!!*!=;:-</text>
+<text x="0" y="252" xml:space="preserve">          ,-~::;;===!!!!!=;;:~,</text>
+<text x="0" y="266" xml:space="preserve">             .,--~~~~~~~--,</text>
+</g>
+<g style="animation-delay:-5.3333s">
+<text x="0" y="28" xml:space="preserve">                $@@@@@@@@@</text>
+<text x="0" y="42" xml:space="preserve">            $$$$$$#########$$$$</text>
+<text x="0" y="56" xml:space="preserve">         $$$###****!!!!!*!***####</text>
+<text x="0" y="70" xml:space="preserve">       ####****!!!!!!!!!!!!!!****##</text>
+<text x="0" y="84" xml:space="preserve">      *#******!==;;;:::::;;==!!*!!***</text>
+<text x="0" y="98" xml:space="preserve">     ****!!!!==:::~--,,,--~::;==!!!**!</text>
+<text x="0" y="112" xml:space="preserve">    !**!!!!=;;:~-,.       .,~~:;==!!!!</text>
+<text x="0" y="126" xml:space="preserve">   =!!!!!!=;::--.          .,-~;;==!!!=</text>
+<text x="0" y="140" xml:space="preserve">   =!!!!!==;:~-.           ..-~:;;===!=</text>
+<text x="0" y="154" xml:space="preserve">   =!!!!==;;:~-,.          .,-~;;======</text>
+<text x="0" y="168" xml:space="preserve">   ;=======;;:~-~         ~~~:;;======;</text>
+<text x="0" y="182" xml:space="preserve">   :;==============     =!*!!*!!!!===;:</text>
+<text x="0" y="196" xml:space="preserve">    :;=====!!!!****##$$$$$$##***!!!==:</text>
+<text x="0" y="210" xml:space="preserve">     :;====!!!***##$$@@@@$$$#**!!!=;:,</text>
+<text x="0" y="224" xml:space="preserve">      ~:;===!!!***##$$$$$##**!*!!=;:</text>
+<text x="0" y="238" xml:space="preserve">       -~:;===!!!!***###******!=;:-</text>
+<text x="0" y="252" xml:space="preserve">         ,-:;;;==!!!!!****!!=;:~,</text>
+<text x="0" y="266" xml:space="preserve">            ,-~::;;;;;;;;;:~-.</text>
+<text x="0" y="280" xml:space="preserve">                  ......</text>
+</g>
+<g style="animation-delay:-5.2667s">
+<text x="0" y="42" xml:space="preserve">              $$$$$$$$$$$$$$$$</text>
+<text x="0" y="56" xml:space="preserve">           $$#####********####$$$</text>
+<text x="0" y="70" xml:space="preserve">        #####********!!!*******####</text>
+<text x="0" y="84" xml:space="preserve">       ####****!!==;;;:;;==!!!****##*</text>
+<text x="0" y="98" xml:space="preserve">      ******!!==;:~------~:;==!!******</text>
+<text x="0" y="112" xml:space="preserve">     ****!*!=;;:-,..    ..,-:;;=!!!***!</text>
+<text x="0" y="126" xml:space="preserve">    =***!!!==:~-,          ,-~;;=!!!**!</text>
+<text x="0" y="140" xml:space="preserve">    !!**!!!=;:~,.          .,~:;==!!!!!=</text>
+<text x="0" y="154" xml:space="preserve">    =!!!!!!=;:~-.          .-~;==!!!!!!=</text>
+<text x="0" y="168" xml:space="preserve">    =!!!!!!!===;:         -;;;!!!!!!!!!;</text>
+<text x="0" y="182" xml:space="preserve">    ;=!!!!***!!!!!=      =!!******!!!!=:</text>
+<text x="0" y="196" xml:space="preserve">    :;=!!!*****#######$#$$#####***!!!=;</text>
+<text x="0" y="210" xml:space="preserve">     :;=!!!***###$$$@@@@@$$$###**!!!=;-</text>
+<text x="0" y="224" xml:space="preserve">      ~;=!!!!**###$$$$@$$$###**!!!=;;-</text>
+<text x="0" y="238" xml:space="preserve">       -:;=!!!!!**########**!!!!!=;:</text>
+<text x="0" y="252" xml:space="preserve">         -::;=!!!!!!!!!!!!!!!!=;:~.</text>
+<text x="0" y="266" xml:space="preserve">            -~;;====!!!!====;:~,</text>
+<text x="0" y="280" xml:space="preserve">               .,-~~~::~~~-,</text>
+</g>
+<g style="animation-delay:-5.2000s">
+<text x="0" y="42" xml:space="preserve">                 @@@$$$$$@@@$</text>
+<text x="0" y="56" xml:space="preserve">            #$$$#####**#####$$$$$</text>
+<text x="0" y="70" xml:space="preserve">          #####**!!!!!!!!!!**####$$</text>
+<text x="0" y="84" xml:space="preserve">        *###*!!!!!!==;;==!!!!!**#####</text>
+<text x="0" y="98" xml:space="preserve">       *##***!!=;::~~~~~~:;==!!****###</text>
+<text x="0" y="112" xml:space="preserve">      *****!!==:~~-,.  ..,-~;;=!****#**</text>
+<text x="0" y="126" xml:space="preserve">     !*****!==;~-.        .-~:;=!!*****!</text>
+<text x="0" y="140" xml:space="preserve">     !*****!=;:~,          ,-:;=!******!</text>
+<text x="0" y="154" xml:space="preserve">     !******!==~,          .:;=!!******!;</text>
+<text x="0" y="168" xml:space="preserve">     =!*******!!;-         :==!!******!=:</text>
+<text x="0" y="182" xml:space="preserve">     =!***######**=      :!!*********!!=:</text>
+<text x="0" y="196" xml:space="preserve">     ;!!***###$$$$$$############****!!=;</text>
+<text x="0" y="210" xml:space="preserve">     -;=!!**##$$$@@@@@@$$$$$####****!=;~</text>
+<text x="0" y="224" xml:space="preserve">      ~;=!!**###$$$@@@$$$$$###**!!*!=;~</text>
+<text x="0" y="238" xml:space="preserve">       ,:=!!****###$$#######**!!!!=;:,</text>
+<text x="0" y="252" xml:space="preserve">         -:==!**!************!!==;:~</text>
+<text x="0" y="266" xml:space="preserve">           ,~:;=!=!!***!!!!!==;:~,</text>
+<text x="0" y="280" xml:space="preserve">              .-~:::::;;;::~~-.</text>
+</g>
+<g style="animation-delay:-5.1333s">
+<text x="0" y="42" xml:space="preserve">                    @@@@@@@@</text>
+<text x="0" y="56" xml:space="preserve">               $$$#######$$$$$$$$</text>
+<text x="0" y="70" xml:space="preserve">            $###**!!!!!!!***###$$$$#</text>
+<text x="0" y="84" xml:space="preserve">          ###**!!!!!===!!!!!***###$$$#</text>
+<text x="0" y="98" xml:space="preserve">        *##***!!=;;:~~~~:;;=!!!**######</text>
+<text x="0" y="112" xml:space="preserve">       **#***!=;::~-....,-~:;==!**#####*</text>
+<text x="0" y="126" xml:space="preserve">      !*****!!=:-,.       .-:;=!!**####*!</text>
+<text x="0" y="140" xml:space="preserve">      !******=;:-.         ,~;=!!**####*!</text>
+<text x="0" y="154" xml:space="preserve">      !**##***==-.         ,:;=!****#***!</text>
+<text x="0" y="168" xml:space="preserve">     ~!*######**=:         :=!!********!=</text>
+<text x="0" y="182" xml:space="preserve">      =**###$$$##*=      :=!*****#*****!=</text>
+<text x="0" y="196" xml:space="preserve">      =!*###$$$$$$$$#***##*######*****!!;</text>
+<text x="0" y="210" xml:space="preserve">      :=!*##$$$$@@@@@$$$$$$#####****!!!;~</text>
+<text x="0" y="224" xml:space="preserve">       ;=!**##$$$$@@@$$$$$$####**!!!!=;~</text>
+<text x="0" y="238" xml:space="preserve">        :;!!!*#####$$$$#####****!!!=;:~</text>
+<text x="0" y="252" xml:space="preserve">         -:==!*!***********!!!!!!=;:~</text>
+<text x="0" y="266" xml:space="preserve">           -:;===!**!!!!*!!!!==;::-.</text>
+<text x="0" y="280" xml:space="preserve">              ,~::;;;;;;;;;:::~-.</text>
+<text x="0" y="294" xml:space="preserve">                   ,,----,,.</text>
+</g>
+<g style="animation-delay:-5.0667s">
+<text x="0" y="42" xml:space="preserve">                       $@@@</text>
+<text x="0" y="56" xml:space="preserve">                 $$$$####$$$$$@@$$</text>
+<text x="0" y="70" xml:space="preserve">             ####***!!!*!***##$$$$$$</text>
+<text x="0" y="84" xml:space="preserve">           ###**!**!!==!!!=!!**##$$$$$</text>
+<text x="0" y="98" xml:space="preserve">          ##**!!==;;::~~:;===!***##$$$##</text>
+<text x="0" y="112" xml:space="preserve">         *#**!!=;:~-,,..,-~:;=!***######*</text>
+<text x="0" y="126" xml:space="preserve">        *##**!==:-,       ,~:;=!**######*</text>
+<text x="0" y="140" xml:space="preserve">       !*###**=;~-         ,:;=!**######*!</text>
+<text x="0" y="154" xml:space="preserve">       **####**=:-         -;=!!**#####**!</text>
+<text x="0" y="168" xml:space="preserve">       !*##$$##*!;         ;=!!***####**!!</text>
+<text x="0" y="182" xml:space="preserve">      :!*#$$$$$$##!      ;=!****####***!!=</text>
+<text x="0" y="196" xml:space="preserve">       =!##$$$@@@$$##********#####****!!=;</text>
+<text x="0" y="210" xml:space="preserve">       ;=*##$$$@@@@$$$$$########******!=;</text>
+<text x="0" y="224" xml:space="preserve">       -;!!*#$$$$$$$$$$$######****!!!!=;:</text>
+<text x="0" y="238" xml:space="preserve">        -;!!!**##$#########****!!!!!=;;-</text>
+<text x="0" y="252" xml:space="preserve">         .:=!!!************!!!!!!!=;:~</text>
+<text x="0" y="266" xml:space="preserve">           -:;==!!!!!*!!!!!!!===;;:~,</text>
+<text x="0" y="280" xml:space="preserve">              -~:;;======;=;;::~~,</text>
+<text x="0" y="294" xml:space="preserve">                  ,----~~~--,.</text>
+</g>
+<g style="animation-delay:-5.0000s">
+<text x="0" y="42" xml:space="preserve">                         @@$</text>
+<text x="0" y="56" xml:space="preserve">                  $$#####$$$$$@@@@$</text>
+<text x="0" y="70" xml:space="preserve">               ###*!!!!*!!**##$$$$$$$</text>
+<text x="0" y="84" xml:space="preserve">             ##*!!!=!=;==!=!!**##$$$$$$</text>
+<text x="0" y="98" xml:space="preserve">           ***!!!=;;:~~~:;;;=!!*##$$$$$#</text>
+<text x="0" y="112" xml:space="preserve">          ****!=;:~-,,..,-~:;=!**##$$$$##</text>
+<text x="0" y="126" xml:space="preserve">         **#**==::-.      ,~:=!**########*</text>
+<text x="0" y="140" xml:space="preserve">        !*###**=:~,        -:=!!*########*=</text>
+<text x="0" y="154" xml:space="preserve">        !######*=:,        :;=!**#######*!=</text>
+<text x="0" y="168" xml:space="preserve">        !#$$$$$#*=-       :=!!***#####***!=</text>
+<text x="0" y="182" xml:space="preserve">        !#$$$@@$$#*      =!!*****###****!!;</text>
+<text x="0" y="196" xml:space="preserve">        !*#$$@@@@$$#****!**************!!=</text>
+<text x="0" y="210" xml:space="preserve">        ;!*#$$$@@$$$#######********!*!!!=;</text>
+<text x="0" y="224" xml:space="preserve">        :=!*##$$$$$$$######******!*!!!=;:</text>
+<text x="0" y="238" xml:space="preserve">         :==**##########*******!*!!!==;:</text>
+<text x="0" y="252" xml:space="preserve">          :;==!!*********!!!!!!!!==;;:-</text>
+<text x="0" y="266" xml:space="preserve">           .:;=!!!!===!!=!!!====;;::-</text>
+<text x="0" y="280" xml:space="preserve">             .-::;=======;;;;;::~~,</text>
+<text x="0" y="294" xml:space="preserve">                 ,,-~~~~~~~-~-,</text>
+</g>
+<g style="animation-delay:-4.9333s">
+<text x="0" y="42" xml:space="preserve">                        $@@@@@@</text>
+<text x="0" y="56" xml:space="preserve">                   ########$$$$@@@@$</text>
+<text x="0" y="70" xml:space="preserve">                #**!!=!!!!!**#$$$$$$$$</text>
+<text x="0" y="84" xml:space="preserve">              **!!====;;;;=!!*###$$$$$$#</text>
+<text x="0" y="98" xml:space="preserve">             **!!=;:~~~~~:;;=!*###$$$$$$#</text>
+<text x="0" y="112" xml:space="preserve">           !**!==:~-,...,-~:=!!*####$$$##*</text>
+<text x="0" y="126" xml:space="preserve">          =***!=;:-,     .-:;=!*#########*!</text>
+<text x="0" y="140" xml:space="preserve">          *###*!;:-.      -:=!***########*!</text>
+<text x="0" y="154" xml:space="preserve">         =*#$$##*=~.      ~;!!***######***!</text>
+<text x="0" y="168" xml:space="preserve">         !#$$$$$#*=.     :==!****####****!=</text>
+<text x="0" y="182" xml:space="preserve">         !#$$@@@$#*;    ;=!!************!!;</text>
+<text x="0" y="196" xml:space="preserve">         =##$@@@$$$#!!!!!!***********!!!==:</text>
+<text x="0" y="210" xml:space="preserve">         ;*##$$$$$##**************!!!!!!=:</text>
+<text x="0" y="224" xml:space="preserve">         :=**########**********!**!!!!=;:</text>
+<text x="0" y="238" xml:space="preserve">          :=!!************!!!!!!!!!!==;~</text>
+<text x="0" y="252" xml:space="preserve">           ;;==!!!!!!!!!!!!!!!!!===;;:~</text>
+<text x="0" y="266" xml:space="preserve">            -;=====!=!!!=!======;;::~,</text>
+<text x="0" y="280" xml:space="preserve">              -::;;;;;=;;;;;;:::~~-</text>
+<text x="0" y="294" xml:space="preserve">                .,-~~~~:~~~~~-,.</text>
+</g>
+<g style="animation-delay:-4.8667s">
+<text x="0" y="42" xml:space="preserve">                       $$$$$@@@@@</text>
+<text x="0" y="56" xml:space="preserve">                   ##*****###$$$$@@@$</text>
+<text x="0" y="70" xml:space="preserve">                 *!!=;;===!**##$$$$$$$$</text>
+<text x="0" y="84" xml:space="preserve">               !!=;;:;;~:;=!**###$$$$$$#</text>
+<text x="0" y="98" xml:space="preserve">              !!==:~----~:;=!**##$$$$$$##</text>
+<text x="0" y="112" xml:space="preserve">             !!=;:~,..  ,-:;!**####$$$###*</text>
+<text x="0" y="126" xml:space="preserve">            !*!=;~,.     ,:=!!**#########*=</text>
+<text x="0" y="140" xml:space="preserve">           !*#*=;;~,.    ~;=!!**########**=</text>
+<text x="0" y="154" xml:space="preserve">           *#$###=:-.    :;=!***######***!=</text>
+<text x="0" y="168" xml:space="preserve">          =#$$$$$#*;.   :;!!!************!=</text>
+<text x="0" y="182" xml:space="preserve">          !#$$@@@$#!-  ;=!!!**********!!!=;</text>
+<text x="0" y="196" xml:space="preserve">          =*$$$$$#*!====!!!!*******!**!!=;</text>
+<text x="0" y="210" xml:space="preserve">          ;!##$###*!!!!!!!!!*******!!!!=;:</text>
+<text x="0" y="224" xml:space="preserve">          :=!**#****!!!!!!!!!!!!!!!!!==;:</text>
+<text x="0" y="238" xml:space="preserve">           :=!!!**!!!!!!!!!!!!!!!!==;;:~</text>
+<text x="0" y="252" xml:space="preserve">           -;=;====!=!=!!=!======;;;::-</text>
+<text x="0" y="266" xml:space="preserve">            .:;;;==;========;=;;;;:~~</text>
+<text x="0" y="280" xml:space="preserve">              -~::;;;;;;;;;::::~~--</text>
+<text x="0" y="294" xml:space="preserve">                 ,-~~~~~~~~~--,,</text>
+</g>
+<g style="animation-delay:-4.8000s">
+<text x="0" y="42" xml:space="preserve">                      ###$$$$$@@@@$</text>
+<text x="0" y="56" xml:space="preserve">                   *!!!!!**#$$$$@$@$$</text>
+<text x="0" y="70" xml:space="preserve">                  =;::;;=!**##$$$$$$$$#</text>
+<text x="0" y="84" xml:space="preserve">                =;:::~:~;=!**###$$$$$$##</text>
+<text x="0" y="98" xml:space="preserve">               =;;~-,.,-:;!!**###$$$$$##*</text>
+<text x="0" y="112" xml:space="preserve">              ==;~-..  ,~;=!**##########*!</text>
+<text x="0" y="126" xml:space="preserve">             =!=;~-..   :=!!**#########**!</text>
+<text x="0" y="140" xml:space="preserve">            ;**!;:~-.  ,;==!***########*!!</text>
+<text x="0" y="154" xml:space="preserve">            !#####=:-. :;=!!************!=</text>
+<text x="0" y="168" xml:space="preserve">            *#$$$$#*;.~;==!!**********!!!=</text>
+<text x="0" y="182" xml:space="preserve">           ;#$@@@@$#=:;==!!!********!!!!=;</text>
+<text x="0" y="196" xml:space="preserve">           ;*#$$$#*;;===!!!!*!!!!!!!!!!=;~</text>
+<text x="0" y="210" xml:space="preserve">           :**##*!======!!!!!!!!!!!!===;:</text>
+<text x="0" y="224" xml:space="preserve">           ~=!!!!!======!!!!!!!!!!===;;~</text>
+<text x="0" y="238" xml:space="preserve">            :;===========!!!========;:~</text>
+<text x="0" y="252" xml:space="preserve">            ~:;;===;============;;;:~-</text>
+<text x="0" y="266" xml:space="preserve">             -~:;;;;;;;;;;;;;;;:::~-,</text>
+<text x="0" y="280" xml:space="preserve">              .~~~::::::;:::::~~-,</text>
+<text x="0" y="294" xml:space="preserve">                 ,-~-~~~~~~~--,.</text>
+<text x="0" y="308" xml:space="preserve">                      ....</text>
+</g>
+<g style="animation-delay:-4.7333s">
+<text x="0" y="28" xml:space="preserve">                         $$@@@@@</text>
+<text x="0" y="42" xml:space="preserve">                     ***##$$$$@@@$$</text>
+<text x="0" y="56" xml:space="preserve">                   ==;=!**##$$$$$$$$#</text>
+<text x="0" y="70" xml:space="preserve">                  ;:~:;=!*###$$$$$$$$#*</text>
+<text x="0" y="84" xml:space="preserve">                 :~~--:;!**####$$$$$##*!</text>
+<text x="0" y="98" xml:space="preserve">                ::-..,~;=!*###########**</text>
+<text x="0" y="112" xml:space="preserve">               ;:~..  :;=!**##########*!=</text>
+<text x="0" y="126" xml:space="preserve">              ;=:~,.. :;=!****#######**!=</text>
+<text x="0" y="140" xml:space="preserve">              =!;:-,.-;=!!******##*****!=</text>
+<text x="0" y="154" xml:space="preserve">             =*###=;~:;=!!!**********!!==</text>
+<text x="0" y="168" xml:space="preserve">             !#$$$$#~;==!!!!*******!!!==;</text>
+<text x="0" y="182" xml:space="preserve">             *$$@@@$;;==!!!!*****!!!!==;~</text>
+<text x="0" y="196" xml:space="preserve">             *#$##!:;===!!!!!!!!!!!!==;:</text>
+<text x="0" y="210" xml:space="preserve">            -!**=;;;;====!!!!!!!!!===;:-</text>
+<text x="0" y="224" xml:space="preserve">             ===;;;;;=======!======;;:~</text>
+<text x="0" y="238" xml:space="preserve">             :;;;;;;;;==========;;;::~</text>
+<text x="0" y="252" xml:space="preserve">             ::::;;;;;;;;;;;;;;;;::~-</text>
+<text x="0" y="266" xml:space="preserve">              ~~::::;;;;;;;;::::~~-</text>
+<text x="0" y="280" xml:space="preserve">               -~~~:::::::::~~~~,</text>
+<text x="0" y="294" xml:space="preserve">                 ,,---~~~----,.</text>
+<text x="0" y="308" xml:space="preserve">                     .....</text>
+</g>
+<g style="animation-delay:-4.6667s">
+<text x="0" y="28" xml:space="preserve">                      #$$$$@@@@$</text>
+<text x="0" y="42" xml:space="preserve">                    !!*##$$$$@$$$$#</text>
+<text x="0" y="56" xml:space="preserve">                   ;;!**##$$$$$$$$$#</text>
+<text x="0" y="70" xml:space="preserve">                  -~;!!*###$$$$$$$##*</text>
+<text x="0" y="84" xml:space="preserve">                 -,-;=!**####$$$$###*!</text>
+<text x="0" y="98" xml:space="preserve">                ~-..;=!**###########*!</text>
+<text x="0" y="112" xml:space="preserve">                ~,.-;=!!***########**!=</text>
+<text x="0" y="126" xml:space="preserve">               :~-.~;=!!****#####****!=</text>
+<text x="0" y="140" xml:space="preserve">               ;:~-:;=!!!***********!=;</text>
+<text x="0" y="154" xml:space="preserve">               !**;:;=!!!*********!!==;</text>
+<text x="0" y="168" xml:space="preserve">              ;*$$~;==!!!!!**!!**!!!=;:</text>
+<text x="0" y="182" xml:space="preserve">              =#$@:;==!!!!!!!!!!!!!==;~</text>
+<text x="0" y="196" xml:space="preserve">              =*#~:;===!!!!!!!!!!===;:</text>
+<text x="0" y="210" xml:space="preserve">              =!~:;;;=============;;:~</text>
+<text x="0" y="224" xml:space="preserve">              ;:::;;;;==========;;::~</text>
+<text x="0" y="238" xml:space="preserve">              :~:::;;;;;====;;;;;::~</text>
+<text x="0" y="252" xml:space="preserve">              ~~::::;;;;;;;;;;:::~-</text>
+<text x="0" y="266" xml:space="preserve">              -~~~::::::::::::~~-,</text>
+<text x="0" y="280" xml:space="preserve">               ,-~~~~~~~~~~~~~-,</text>
+<text x="0" y="294" xml:space="preserve">                 ,,--------,,,</text>
+<text x="0" y="308" xml:space="preserve">                     .....</text>
+</g>
+<g style="animation-delay:-4.6000s">
+<text x="0" y="14" xml:space="preserve">                        @@@</text>
+<text x="0" y="28" xml:space="preserve">                    #$$$@@@@@$$</text>
+<text x="0" y="42" xml:space="preserve">                  =*##$$$$$$$$$##</text>
+<text x="0" y="56" xml:space="preserve">                 :=**##$$$$$$$$##*</text>
+<text x="0" y="70" xml:space="preserve">                 :=!*###$$$$$$$##*!</text>
+<text x="0" y="84" xml:space="preserve">                 ;=!**###########**=</text>
+<text x="0" y="98" xml:space="preserve">                 ;=!**##########**!=</text>
+<text x="0" y="112" xml:space="preserve">                -;=!!***#######***!=</text>
+<text x="0" y="126" xml:space="preserve">                -;=!!************!!=</text>
+<text x="0" y="140" xml:space="preserve">                ~;=!!!**********!!==~</text>
+<text x="0" y="154" xml:space="preserve">                :;==!!!!******!!!!=;</text>
+<text x="0" y="168" xml:space="preserve">                :;==!!!!!!!!!!!!==;;</text>
+<text x="0" y="182" xml:space="preserve">               ::;===!!!!!!!!!!===;:</text>
+<text x="0" y="196" xml:space="preserve">               ~:;;===!!!!!!!!===;:~</text>
+<text x="0" y="210" xml:space="preserve">               ~:;;============;;::-</text>
+<text x="0" y="224" xml:space="preserve">               ~::;;;;========;;;:~</text>
+<text x="0" y="238" xml:space="preserve">               ~~::;;;;;;;;;;;;::~</text>
+<text x="0" y="252" xml:space="preserve">               -~:::::;;;;;::::~-</text>
+<text x="0" y="266" xml:space="preserve">               -~~~~::::::::~~~-.</text>
+<text x="0" y="280" xml:space="preserve">               ,--~~~~~~~~~~--.</text>
+<text x="0" y="294" xml:space="preserve">                 .,-------,,.</text>
+<text x="0" y="308" xml:space="preserve">                     ....</text>
+</g>
+<g style="animation-delay:-4.5333s">
+<text x="0" y="14" xml:space="preserve">                    $@@@@@</text>
+<text x="0" y="28" xml:space="preserve">                 *#$$$@@@$$$#</text>
+<text x="0" y="42" xml:space="preserve">                *##$$$$$$$$$##*</text>
+<text x="0" y="56" xml:space="preserve">               !*###$$$$$$$$##*=</text>
+<text x="0" y="70" xml:space="preserve">               !**####$$$$####*!</text>
+<text x="0" y="84" xml:space="preserve">              ;!!**###########*!=</text>
+<text x="0" y="98" xml:space="preserve">              ;!***#########***!=</text>
+<text x="0" y="112" xml:space="preserve">              ==!****#####****!!=</text>
+<text x="0" y="126" xml:space="preserve">             ~;=!!************!!=:</text>
+<text x="0" y="140" xml:space="preserve">             :;=!!!*********!!!==:</text>
+<text x="0" y="154" xml:space="preserve">             ~;==!!!!!***!!!!!==;~</text>
+<text x="0" y="168" xml:space="preserve">             ~;==!!!!!!!!!!!!!==;~</text>
+<text x="0" y="182" xml:space="preserve">             ~;;===!!!!!!!!!!==;:-</text>
+<text x="0" y="196" xml:space="preserve">             ~:;;====!!!!=====;;:</text>
+<text x="0" y="210" xml:space="preserve">             -:;;;===========;;:~</text>
+<text x="0" y="224" xml:space="preserve">             -::;;;;======;;;;:~-</text>
+<text x="0" y="238" xml:space="preserve">              ~:::;;;;;;;;;;::~-</text>
+<text x="0" y="252" xml:space="preserve">              -~:::::;;::::::~~,</text>
+<text x="0" y="266" xml:space="preserve">              ,-~~~:::::::~~~-,</text>
+<text x="0" y="280" xml:space="preserve">               ,---~~~~~~~--,,</text>
+<text x="0" y="294" xml:space="preserve">                .,,,-----,,,</text>
+<text x="0" y="308" xml:space="preserve">                    .....</text>
+</g>
+<g style="animation-delay:-4.4667s">
+<text x="0" y="14" xml:space="preserve">                  @@@@@$</text>
+<text x="0" y="28" xml:space="preserve">               $$$@@@$$$$#*</text>
+<text x="0" y="42" xml:space="preserve">             *#$$$$$$$$$$##*</text>
+<text x="0" y="56" xml:space="preserve">            !*##$$$$$$$$###*=</text>
+<text x="0" y="70" xml:space="preserve">            !*####$$$$####**!</text>
+<text x="0" y="84" xml:space="preserve">           =!**###########**!;</text>
+<text x="0" y="98" xml:space="preserve">           =!**##########**!!;</text>
+<text x="0" y="112" xml:space="preserve">           =!!***######****!=;</text>
+<text x="0" y="126" xml:space="preserve">          ~=!!************!!=;~</text>
+<text x="0" y="140" xml:space="preserve">          :;=!!!********!!!!=;~</text>
+<text x="0" y="154" xml:space="preserve">          ~;==!!!!!***!!!!!==;~</text>
+<text x="0" y="168" xml:space="preserve">          ~;;==!!!!!!!!!!!!==;:</text>
+<text x="0" y="182" xml:space="preserve">          ~:;==!!!!!!!!!!===;;~</text>
+<text x="0" y="196" xml:space="preserve">           :;;=====!!!!=====;:~</text>
+<text x="0" y="210" xml:space="preserve">           ~:;;;==========;;::~</text>
+<text x="0" y="224" xml:space="preserve">           -~:;;;;======;;;;:~-</text>
+<text x="0" y="238" xml:space="preserve">            ~:::;;;;;;;;;;::~~</text>
+<text x="0" y="252" xml:space="preserve">            -~~::::::;;::::~~-</text>
+<text x="0" y="266" xml:space="preserve">             ,-~~~::::::~~~~-,</text>
+<text x="0" y="280" xml:space="preserve">              .---~~~~~~~---,</text>
+<text x="0" y="294" xml:space="preserve">                .,,-----,,,</text>
+<text x="0" y="308" xml:space="preserve">                    ....</text>
+</g>
+<g style="animation-delay:-4.4000s">
+<text x="0" y="14" xml:space="preserve">                 @@@$</text>
+<text x="0" y="28" xml:space="preserve">             $$@@@@$$$$#</text>
+<text x="0" y="42" xml:space="preserve">           #$$$$$$$$$$##*!</text>
+<text x="0" y="56" xml:space="preserve">          *##$$$$$$$$##**=:</text>
+<text x="0" y="70" xml:space="preserve">         **##$$$$$$$##**!=:</text>
+<text x="0" y="84" xml:space="preserve">        =**###########**!=:</text>
+<text x="0" y="98" xml:space="preserve">        =!*###########**!=;</text>
+<text x="0" y="112" xml:space="preserve">        =!***#######***!!=;-</text>
+<text x="0" y="126" xml:space="preserve">        =!!************!!=;-</text>
+<text x="0" y="140" xml:space="preserve">       ~;=!!**********!!==;~</text>
+<text x="0" y="154" xml:space="preserve">       ~;=!!!!******!!!!!=;:</text>
+<text x="0" y="168" xml:space="preserve">        ;;==!!!!!!!!!!!!==;:</text>
+<text x="0" y="182" xml:space="preserve">        :;==!!!!!!!!!!!===;::</text>
+<text x="0" y="196" xml:space="preserve">        ~;;====!!!=!!!===;;:-</text>
+<text x="0" y="210" xml:space="preserve">        ,::;;============;;:~</text>
+<text x="0" y="224" xml:space="preserve">         -::;;=========;;;::~</text>
+<text x="0" y="238" xml:space="preserve">          ~~:;;;;;;;;;;;;:::~</text>
+<text x="0" y="252" xml:space="preserve">           -~:::;:;;;;;:::~~~</text>
+<text x="0" y="266" xml:space="preserve">            --~~:::::::::~~~-</text>
+<text x="0" y="280" xml:space="preserve">             ,--~~~~~~~~~---</text>
+<text x="0" y="294" xml:space="preserve">               .,--------,,</text>
+<text x="0" y="308" xml:space="preserve">                   ....</text>
+</g>
+<g style="animation-delay:-4.3333s">
+<text x="0" y="28" xml:space="preserve">            $@@@@$$$$#</text>
+<text x="0" y="42" xml:space="preserve">         #$$$@$$$$$##**!</text>
+<text x="0" y="56" xml:space="preserve">        #$$$$$$$$$###*!=;</text>
+<text x="0" y="70" xml:space="preserve">       *##$$$$$$$###*!=;-~</text>
+<text x="0" y="84" xml:space="preserve">      !*###$$$$####**!=;-,-</text>
+<text x="0" y="98" xml:space="preserve">      !*###########**!=:..-~</text>
+<text x="0" y="112" xml:space="preserve">     =!**########****!=;-.,~</text>
+<text x="0" y="126" xml:space="preserve">     =!!***#####****!!=;~.-~:</text>
+<text x="0" y="140" xml:space="preserve">     ;=!***********!!!=;:-::;</text>
+<text x="0" y="154" xml:space="preserve">     ;=!!!*********!!!==:;=*!</text>
+<text x="0" y="168" xml:space="preserve">     :==!!!!!!***!!!!!==;~$$*;</text>
+<text x="0" y="182" xml:space="preserve">     ~;===!!!!!!!!!!!===;:@$#!</text>
+<text x="0" y="196" xml:space="preserve">      :;====!!!!!!!!====;:~#*!</text>
+<text x="0" y="210" xml:space="preserve">      ~:;;=====!!!!====;;;:~!=</text>
+<text x="0" y="224" xml:space="preserve">       ~:;;;===========;;::::;</text>
+<text x="0" y="238" xml:space="preserve">        ~::;;;;;====;;;;;:::~:</text>
+<text x="0" y="252" xml:space="preserve">         -~::;;;;;;;;;;::::~~~</text>
+<text x="0" y="266" xml:space="preserve">          --~~::::::::::::~~~-</text>
+<text x="0" y="280" xml:space="preserve">            ,--~~~~~~~~~~~--,</text>
+<text x="0" y="294" xml:space="preserve">              ,,,--------,,</text>
+<text x="0" y="308" xml:space="preserve">                  .....</text>
+</g>
+<g style="animation-delay:-4.2667s">
+<text x="0" y="28" xml:space="preserve">            @@@@@$$</text>
+<text x="0" y="42" xml:space="preserve">         $@@@@$$$$##***</text>
+<text x="0" y="56" xml:space="preserve">       $$$$$$$$$##**!!==!</text>
+<text x="0" y="70" xml:space="preserve">     *#$$$$$$$$###*!=;:~~;</text>
+<text x="0" y="84" xml:space="preserve">     *#$$$$$$$###*!==:--~~:</text>
+<text x="0" y="98" xml:space="preserve">    !*##########**!=;~,..-::</text>
+<text x="0" y="112" xml:space="preserve">   =!*#########***!=;~  .,-:;</text>
+<text x="0" y="126" xml:space="preserve">   =!***#######***!!=: ..,~:;;</text>
+<text x="0" y="140" xml:space="preserve">   ;!!****#******!!==;-.,~:;==</text>
+<text x="0" y="154" xml:space="preserve">   ;=!!**********!!!=;:~;=###*;</text>
+<text x="0" y="168" xml:space="preserve">   ;=!!!********!!!!==;~#$$$$#!</text>
+<text x="0" y="182" xml:space="preserve">   :;=!!!!!!****!!!!==;:$@@@$$*</text>
+<text x="0" y="196" xml:space="preserve">    :;==!!!!!!!!!!!!===;:!##$#*</text>
+<text x="0" y="210" xml:space="preserve">    -:;===!!!!!!!!!!===;;;;=**!-</text>
+<text x="0" y="224" xml:space="preserve">     ~:;;;=====!=======;;;;;===</text>
+<text x="0" y="238" xml:space="preserve">      ~::;;===========;;;;;;;;:</text>
+<text x="0" y="252" xml:space="preserve">       -~::;;;;;;;;;;;;;;;;::::</text>
+<text x="0" y="266" xml:space="preserve">        .-~~::::;;;;;::::::::~</text>
+<text x="0" y="280" xml:space="preserve">          .--~~~:::::::~~~~~-</text>
+<text x="0" y="294" xml:space="preserve">             .,----~~~----,</text>
+<text x="0" y="308" xml:space="preserve">                   ...</text>
+</g>
+<g style="animation-delay:-4.2000s">
+<text x="0" y="42" xml:space="preserve">         $@@@@$$$#####</text>
+<text x="0" y="56" xml:space="preserve">      #$$@@$$$$##***!!!!*</text>
+<text x="0" y="70" xml:space="preserve">     #$$$$$$$$##**==;;:;;=</text>
+<text x="0" y="84" xml:space="preserve">    ##$$$$$$###**!=;~-~:;:;=</text>
+<text x="0" y="98" xml:space="preserve">   *###$$$$###**!=;:-,,,-~;;=</text>
+<text x="0" y="112" xml:space="preserve">  !*##########**!=;~,  ..-~;==</text>
+<text x="0" y="126" xml:space="preserve">  !**#########**!=;:   ..,~;=!=</text>
+<text x="0" y="140" xml:space="preserve">  =!**######****!==:,  .-~:=!**;</text>
+<text x="0" y="154" xml:space="preserve">  =!************!!=;: .-:=*####!</text>
+<text x="0" y="168" xml:space="preserve">  ==!***********!!!=;~.;!#$$$$$*</text>
+<text x="0" y="182" xml:space="preserve">  :=!!**********!!!==;:!#$$@@@$*;</text>
+<text x="0" y="196" xml:space="preserve">  ~;==!!!!!!!!!!!!!!==;;;*#$$$#*;</text>
+<text x="0" y="210" xml:space="preserve">   :;===!!!!!!!!!!!!!=====!*##*!;</text>
+<text x="0" y="224" xml:space="preserve">    ~;====!!!!!!!!!!======!!!*!=-</text>
+<text x="0" y="238" xml:space="preserve">     ~:;;;====================;:</text>
+<text x="0" y="252" xml:space="preserve">      -::;;;;===============;;:~</text>
+<text x="0" y="266" xml:space="preserve">       .-~::;;;;;;;;;;;;;;;:::~</text>
+<text x="0" y="280" xml:space="preserve">         .--~::::::::;;::::~~.</text>
+<text x="0" y="294" xml:space="preserve">            .,---~~~~~~~--,</text>
+<text x="0" y="308" xml:space="preserve">                  .....</text>
+</g>
+<g style="animation-delay:-4.1333s">
+<text x="0" y="42" xml:space="preserve">           @@@@@$$$$$</text>
+<text x="0" y="56" xml:space="preserve">       $@@@@$$$###******</text>
+<text x="0" y="70" xml:space="preserve">     #$$$$$$$##**!!=====!!*</text>
+<text x="0" y="84" xml:space="preserve">    #$$$$$$###*!!=;;::::;==!!</text>
+<text x="0" y="98" xml:space="preserve">   ##$$$$$###**!=;:~----~:;=!!</text>
+<text x="0" y="112" xml:space="preserve">  *###$$#####*!!=:-,  ..,-:;=!!</text>
+<text x="0" y="126" xml:space="preserve"> =*#########**!!;:-     .-~;=!*!</text>
+<text x="0" y="140" xml:space="preserve"> !**#######***!!=;~    .,~;=!*#*!</text>
+<text x="0" y="154" xml:space="preserve"> =!***#####****!!=:    .-:**#$$#*</text>
+<text x="0" y="168" xml:space="preserve"> ==!***********!!==:    ;*#$$$$$#=</text>
+<text x="0" y="182" xml:space="preserve"> ;=!************!!!=;  ,!#$@@@@$#=</text>
+<text x="0" y="196" xml:space="preserve">  ;=!!**!********!!!====!#$$$$$##=</text>
+<text x="0" y="210" xml:space="preserve">  :;==!!!*******!!!!!!!!!*###$##*;</text>
+<text x="0" y="224" xml:space="preserve">   ~;==!!!!!!!!!!!!!!!!!*****#**=:</text>
+<text x="0" y="238" xml:space="preserve">    ~:;====!!!!!!!!!!!!!!!!!!!!=:</text>
+<text x="0" y="252" xml:space="preserve">     -~:;;;=====!=!=!===!!=====:-</text>
+<text x="0" y="266" xml:space="preserve">       -~::;;;=============;;;:,</text>
+<text x="0" y="280" xml:space="preserve">         --~~:::;;;;;;;;;:;::,</text>
+<text x="0" y="294" xml:space="preserve">            ,,--~~~~~~~~~-,</text>
+<text x="0" y="308" xml:space="preserve">                   .</text>
+</g>
+<g style="animation-delay:-4.0667s">
+<text x="0" y="42" xml:space="preserve">             @@@@@@$</text>
+<text x="0" y="56" xml:space="preserve">        $@@@@$$$$########</text>
+<text x="0" y="70" xml:space="preserve">      $$$$$$$###**!!!!!!!**#</text>
+<text x="0" y="84" xml:space="preserve">    #$$$$$$###*!!==;;====;!!**</text>
+<text x="0" y="98" xml:space="preserve">   ##$$$$$###*!!;:::~-~::;=!!**</text>
+<text x="0" y="112" xml:space="preserve">  *##$$$$###*!!=:~-,....-~:;!!**!</text>
+<text x="0" y="126" xml:space="preserve"> =*########**!=;:-      .,~;=!***=</text>
+<text x="0" y="140" xml:space="preserve"> !*########**!!=:-      .-:=!*###*</text>
+<text x="0" y="154" xml:space="preserve"> !***######***!=;~      .~;*##$$##=</text>
+<text x="0" y="168" xml:space="preserve"> !!****###*****!==:     .;*#$$$$$#!</text>
+<text x="0" y="182" xml:space="preserve"> =!!!***********!!=;    ;*#$@@@$$#!</text>
+<text x="0" y="196" xml:space="preserve"> :=!!!!**********!!!!!!!*#$$@@@$$*!</text>
+<text x="0" y="210" xml:space="preserve">  ;=!!!*!***************##$$$$$$#!;</text>
+<text x="0" y="224" xml:space="preserve">   :;==!!!!!***********########*!=;</text>
+<text x="0" y="238" xml:space="preserve">    :;===!!!!!!!!**********#**!!!;</text>
+<text x="0" y="252" xml:space="preserve">     -:;====!=!!!!!!!!!!!!!!!==;:</text>
+<text x="0" y="266" xml:space="preserve">       -~:;;======!!!!!==!=;==:~</text>
+<text x="0" y="280" xml:space="preserve">         --~::;;;;;;;;=;;;;:~-</text>
+<text x="0" y="294" xml:space="preserve">            .,-~~~~~:~~~~~-</text>
+</g>
+<g style="animation-delay:-4.0000s">
+<text x="0" y="42" xml:space="preserve">                 @@</text>
+<text x="0" y="56" xml:space="preserve">         $@@@@$$$######$$$</text>
+<text x="0" y="70" xml:space="preserve">       $$$$$$###***!**!!**###</text>
+<text x="0" y="84" xml:space="preserve">     #$$$$$###*!=====!!!=!!!*##</text>
+<text x="0" y="98" xml:space="preserve">   !#$$$$$##**!==;:::~~::;=!!!***</text>
+<text x="0" y="112" xml:space="preserve">  =##$$$###**!=;;~-,...,-~:;=!****</text>
+<text x="0" y="126" xml:space="preserve">  *########*!!=;~,      .,~;=!**#**</text>
+<text x="0" y="140" xml:space="preserve"> =**#######**!=;-        .-;=*####*=</text>
+<text x="0" y="154" xml:space="preserve"> =!**######**!=;:        ,:=*######!</text>
+<text x="0" y="168" xml:space="preserve"> ;!***#####***!==:       -=*#$$$$##!</text>
+<text x="0" y="182" xml:space="preserve"> ;!!****###*****!==      !#$$@@$$$#!</text>
+<text x="0" y="196" xml:space="preserve">  ;!!!******************#$$@@@@$$#*!</text>
+<text x="0" y="210" xml:space="preserve">  ;=!!!**********#######$$$@@@$$#*!;</text>
+<text x="0" y="224" xml:space="preserve">   :;==!!!!*******#####$$$$$$###*!=:</text>
+<text x="0" y="238" xml:space="preserve">    :;===!!!!!******#########**!!=:</text>
+<text x="0" y="252" xml:space="preserve">     -:;;==!!!!!!!!********!!!!!;~</text>
+<text x="0" y="266" xml:space="preserve">       -~:;=;===!!!!!!!!=!=!!=;:.</text>
+<text x="0" y="280" xml:space="preserve">         ,~~::;;;;;=====;;;:~~.</text>
+<text x="0" y="294" xml:space="preserve">             ,--~~~~~~~~~-,</text>
+</g>
+<g style="animation-delay:-3.9333s">
+<text x="0" y="42" xml:space="preserve">                 @@@@</text>
+<text x="0" y="56" xml:space="preserve">           @@@$$$$$$##$$$$$$</text>
+<text x="0" y="70" xml:space="preserve">        $$$$$$##***!*!!!!**####</text>
+<text x="0" y="84" xml:space="preserve">      $$$$$##**!!!!!==!!!!*!**###</text>
+<text x="0" y="98" xml:space="preserve">    ##$$$###*!!==;;::~~::;=!!!**##</text>
+<text x="0" y="112" xml:space="preserve">   *#######**!=;:~-,...,-~:==!!**#*</text>
+<text x="0" y="126" xml:space="preserve">  =*######**!=;:~,       ,-:;!***##*</text>
+<text x="0" y="140" xml:space="preserve">  !*######**!=;:,         -:;=**###*!</text>
+<text x="0" y="154" xml:space="preserve">  !**#####***!=:-         -:=**####*!</text>
+<text x="0" y="168" xml:space="preserve">  =!***####***!=;         ;!*#$$$##*!</text>
+<text x="0" y="182" xml:space="preserve">  =!****####****!=;      =*#$$$$$$#*!~</text>
+<text x="0" y="196" xml:space="preserve">  ;=!******#####*******#$$$@@@$$$##*=</text>
+<text x="0" y="210" xml:space="preserve">   ;=!!!****########$$$$$@@@@$$$##*=;</text>
+<text x="0" y="224" xml:space="preserve">   ~;=!!*!****######$$$$$$$$$$##*!!=-</text>
+<text x="0" y="238" xml:space="preserve">    -;;=!!!*!*****######$$###**!!!;-</text>
+<text x="0" y="252" xml:space="preserve">      :;;==!!!*!!**********!!!!=;:</text>
+<text x="0" y="266" xml:space="preserve">       ,~::;==!!!!!**!!!!!!!==;:-</text>
+<text x="0" y="280" xml:space="preserve">          ,~~::;;==;=====;;:~-</text>
+<text x="0" y="294" xml:space="preserve">              ,,--~~~~--,,.</text>
+</g>
+<g style="animation-delay:-3.8667s">
+<text x="0" y="42" xml:space="preserve">                @@@@@@@@</text>
+<text x="0" y="56" xml:space="preserve">           $$$$$$#########$$$</text>
+<text x="0" y="70" xml:space="preserve">        #$$$$###****!**!!!**###$</text>
+<text x="0" y="84" xml:space="preserve">      #$$$###**!!!!====!!!!!!!*###</text>
+<text x="0" y="98" xml:space="preserve">     *#####**!=!=;;::~~::;==!!***##*</text>
+<text x="0" y="112" xml:space="preserve">    *#####**!!=;:~-,....,-~:==!****#*</text>
+<text x="0" y="126" xml:space="preserve">   !*#####*!!=;:~,       .,~;=!!*****!</text>
+<text x="0" y="140" xml:space="preserve">   !*####**!!=;~,         .-:;=******!</text>
+<text x="0" y="154" xml:space="preserve">   !***#****!=;:.         .-:!***###*!</text>
+<text x="0" y="168" xml:space="preserve">   !!********!!=:         ~=!*######*!~</text>
+<text x="0" y="182" xml:space="preserve">   =!!****#*****!=:      =*##$$$###**!</text>
+<text x="0" y="196" xml:space="preserve">   ;=!!***#########****#$$$$$$$$###*!=</text>
+<text x="0" y="210" xml:space="preserve">   :;!!!****######$$$$$@@@@@$$$$##*!!:</text>
+<text x="0" y="224" xml:space="preserve">    ~;=!!*****###$$$$$$$@$$$$###**!=;</text>
+<text x="0" y="238" xml:space="preserve">     -;;=!!!!***######$$$$###**!!!=:</text>
+<text x="0" y="252" xml:space="preserve">       ~;==!!!*!!!**********!!!!;:-</text>
+<text x="0" y="266" xml:space="preserve">        .-~;;===!!!!!!!!!*!!!=;:,</text>
+<text x="0" y="280" xml:space="preserve">           .-~~;;;;=;;;;;;;:~-</text>
+<text x="0" y="294" xml:space="preserve">                .,,,,-,,.</text>
+</g>
+<g style="animation-delay:-3.8000s">
+<text x="0" y="42" xml:space="preserve">               $@@@@$$$@@@@</text>
+<text x="0" y="56" xml:space="preserve">           $$$$$############$$$#</text>
+<text x="0" y="70" xml:space="preserve">         $$$###**!!!****!!!**#####</text>
+<text x="0" y="84" xml:space="preserve">       #####**!*!!!======!!!!!!**###</text>
+<text x="0" y="98" xml:space="preserve">      ###***!!!==;:~~--~~:;==!!!***#*</text>
+<text x="0" y="112" xml:space="preserve">     *##****!=;;~-,..   .,-~;==!******</text>
+<text x="0" y="126" xml:space="preserve">    !******!=;;~-.        .-::=!!*****!</text>
+<text x="0" y="140" xml:space="preserve">    !*****!!=;:-.          ,~:;=!*****!</text>
+<text x="0" y="154" xml:space="preserve">   ;!******!!=;:.          ,~==!!*****!</text>
+<text x="0" y="168" xml:space="preserve">   :=!******!!==:         -;=!*******!!</text>
+<text x="0" y="182" xml:space="preserve">   :=!!*********!!;      =!**####****!=</text>
+<text x="0" y="196" xml:space="preserve">    ;!!*****#############$$$$$###***!=;</text>
+<text x="0" y="210" xml:space="preserve">    ~;!!!***####$$$$$@@@@@@$$$##**!!=;-</text>
+<text x="0" y="224" xml:space="preserve">     ~;=!!****###$$$$@@@$$$$###**!!=;-</text>
+<text x="0" y="238" xml:space="preserve">      -:;=!!!!**####$$$$$###**!!!=;:,</text>
+<text x="0" y="252" xml:space="preserve">        ~:;==!!!!!!********!!!!==:~</text>
+<text x="0" y="266" xml:space="preserve">          -~:;==!!!!!!!!!!!==;:~,</text>
+<text x="0" y="280" xml:space="preserve">             .-~:::;;;;;;:~~-.</text>
+</g>
+<g style="animation-delay:-3.7333s">
+<text x="0" y="42" xml:space="preserve">              $$$$$$$$$$$$$$$$</text>
+<text x="0" y="56" xml:space="preserve">           $$$####********####$$$</text>
+<text x="0" y="70" xml:space="preserve">         ####******************####*</text>
+<text x="0" y="84" xml:space="preserve">       *##**!!*!===;;;;;;===!*!!**###</text>
+<text x="0" y="98" xml:space="preserve">      ****!!!!=;;:~~----~~:;;=!!!!****</text>
+<text x="0" y="112" xml:space="preserve">     !***!!!==::~,..    ..-~::==!!!****</text>
+<text x="0" y="126" xml:space="preserve">     !**!!!==:~-,.        ..-::==!!!***!</text>
+<text x="0" y="140" xml:space="preserve">    =!!!!!!=;:~,.          .,~:;=!!!!*!!</text>
+<text x="0" y="154" xml:space="preserve">    =!!!!!!=;;:-.          .,~:;=!!!!!!=</text>
+<text x="0" y="168" xml:space="preserve">    ;=!!!!!!===;;,         ::=;=!!!!!!!=</text>
+<text x="0" y="182" xml:space="preserve">    :=!!!!****!!*!=      =!!!!!!**!!!!=;</text>
+<text x="0" y="196" xml:space="preserve">     ;=!!!****####$$$########*****!!!=;~</text>
+<text x="0" y="210" xml:space="preserve">     -;=!!!!*###$$$@@@@@$$$###**!!!!=;:</text>
+<text x="0" y="224" xml:space="preserve">      -:==!!***##$$$$$$$$$###**!!!==;~</text>
+<text x="0" y="238" xml:space="preserve">        :;=!!****#########*****!!=;:-</text>
+<text x="0" y="252" xml:space="preserve">         ,~:;=!*************!!==:~-</text>
+<text x="0" y="266" xml:space="preserve">            ,~:;;==========;;:~-.</text>
+<text x="0" y="280" xml:space="preserve">                ,--~~~~~~--,.</text>
+</g>
+<g style="animation-delay:-3.6667s">
+<text x="0" y="28" xml:space="preserve">                  @@@@@@@@@</text>
+<text x="0" y="42" xml:space="preserve">             $$$$########$#$$$$$</text>
+<text x="0" y="56" xml:space="preserve">           ###****!*!**!!****####$#</text>
+<text x="0" y="70" xml:space="preserve">         #***!*!!!!!!!!!!!*******####</text>
+<text x="0" y="84" xml:space="preserve">       ****!!!!=;;;;:::;;;;=!!*!!***#*</text>
+<text x="0" y="98" xml:space="preserve">      !!!!!!==;:~~~--,---~~:;;=!!!*!***</text>
+<text x="0" y="112" xml:space="preserve">      !!!!==;;~~-,.      .,-~::==!!!*!*!</text>
+<text x="0" y="126" xml:space="preserve">     =!!!==;:~~,.          .,~:;;==!!!!!=</text>
+<text x="0" y="140" xml:space="preserve">     =!!===;:~-.            .-~:;;=!!!!!=</text>
+<text x="0" y="154" xml:space="preserve">     ======;;:-,.          ..-~:;;==!!!==</text>
+<text x="0" y="168" xml:space="preserve">     ;======;=:;;~         ~:~:=;=======;</text>
+<text x="0" y="182" xml:space="preserve">     :;===!!!!!**!!=     ===;=;========;:</text>
+<text x="0" y="196" xml:space="preserve">      :;=!!!***##$$$$$$###**!!!!!=====;:</text>
+<text x="0" y="210" xml:space="preserve">      ,:;=!!!**#$$$@@@@$$##***!!!====;:</text>
+<text x="0" y="224" xml:space="preserve">        ~;=!!!**##$$$$$$###**!!!===;:~</text>
+<text x="0" y="238" xml:space="preserve">         -:;=!**!****#*****!!!!=;;;~-</text>
+<text x="0" y="252" xml:space="preserve">           ,~:;=!!**!!!!*!!!==;;:~,</text>
+<text x="0" y="266" xml:space="preserve">              .~~:;;;;;;;;;::~-,</text>
+<text x="0" y="280" xml:space="preserve">                    ......</text>
+</g>
+<g style="animation-delay:-3.6000s">
+<text x="0" y="28" xml:space="preserve">                $$$$$$$$$$$$@$</text>
+<text x="0" y="42" xml:space="preserve">            #$#####*****#####$$$$$</text>
+<text x="0" y="56" xml:space="preserve">          ##****!!!!!!!***!****#####</text>
+<text x="0" y="70" xml:space="preserve">        ***!!!!!!========!!!**!!***###</text>
+<text x="0" y="84" xml:space="preserve">       !!!!!==;;;::~~~~::;;;=!!!!******</text>
+<text x="0" y="98" xml:space="preserve">      =!!==;;::~~-,,,,,,--~~:;;==!!!!***</text>
+<text x="0" y="112" xml:space="preserve">      ====;::~~,.        .,,-~:;;=!!!!!!!</text>
+<text x="0" y="126" xml:space="preserve">     ;===;::~-,.           .,-~::;==!!!!=</text>
+<text x="0" y="140" xml:space="preserve">     ;=;;;::~-..            .,-~::;======</text>
+<text x="0" y="154" xml:space="preserve">     :;;;;;:~-,...          .,-~::;;=====</text>
+<text x="0" y="168" xml:space="preserve">     -:;;;;;::~~::         .,--~:;;;;===;</text>
+<text x="0" y="182" xml:space="preserve">      :;;;;==;=!****!    =;;;~:::;;;;;;;:</text>
+<text x="0" y="196" xml:space="preserve">       :;;===!**##$@@$$##*!!=;;;;;;;;;;:-</text>
+<text x="0" y="210" xml:space="preserve">        ~;==!!**#$$$@@$$##*!!===;;;;::~-</text>
+<text x="0" y="224" xml:space="preserve">         -:;=!!***###$###*!!!==;;;;::~,</text>
+<text x="0" y="238" xml:space="preserve">           -:;=!!!!!!!!!!!!!==;;::~-,</text>
+<text x="0" y="252" xml:space="preserve">             ,~:;;=!!!!!!==;;::~~-.</text>
+<text x="0" y="266" xml:space="preserve">                 .-~~~~~~~~--,.</text>
+</g>
+<g style="animation-delay:-3.5333s">
+<text x="0" y="14" xml:space="preserve">                     @@@</text>
+<text x="0" y="28" xml:space="preserve">              $$$$$$$$$$$$$$$$$</text>
+<text x="0" y="42" xml:space="preserve">           #####**********#####$$$$</text>
+<text x="0" y="56" xml:space="preserve">         ***!!!!!!!!!!!*!*!*****#####</text>
+<text x="0" y="70" xml:space="preserve">        !!!!=====;;;;;;===!!!*!!****##*</text>
+<text x="0" y="84" xml:space="preserve">       !=!==;;;::~~~~~~~:;;;;==!!*!!****</text>
+<text x="0" y="98" xml:space="preserve">      ===;;;:~~--,,,,,,,-~~~:;;==!!!!!!!!</text>
+<text x="0" y="112" xml:space="preserve">      ;;;:~~--,.        ...,-~~;;;===!!!!</text>
+<text x="0" y="126" xml:space="preserve">      ;;::~~,.              ,--~::;=====!=</text>
+<text x="0" y="140" xml:space="preserve">     ::::~~-,..              ,,-~~:;;;====</text>
+<text x="0" y="154" xml:space="preserve">      :::~~--,....           .,-~~::;;;;;;</text>
+<text x="0" y="168" xml:space="preserve">      ~::::~~~---;;        ...,-~~:::;;;;:</text>
+<text x="0" y="182" xml:space="preserve">       ~::::::;;!*####! !=:~,--~~~:::::::</text>
+<text x="0" y="196" xml:space="preserve">       ,~::;;==!*#$$@@$#*!=;:::~~::::::~~</text>
+<text x="0" y="210" xml:space="preserve">         -:;===!**#$$$$#**!=;::::::::~~-</text>
+<text x="0" y="224" xml:space="preserve">          ,~:;=!!!*******!!=;;:::~~~--,</text>
+<text x="0" y="238" xml:space="preserve">            .-~;=!!!!*!!!!=;;:::~--,.</text>
+<text x="0" y="252" xml:space="preserve">                ,~~:;;;;;;:~~~~-,.</text>
+<text x="0" y="266" xml:space="preserve">                      ....</text>
+</g>
+<g style="animation-delay:-3.4667s">
+<text x="0" y="14" xml:space="preserve">                  @@@@@@@@@</text>
+<text x="0" y="28" xml:space="preserve">             $$$#$$###$$$$$$$$$$</text>
+<text x="0" y="42" xml:space="preserve">          ###*************#######$$</text>
+<text x="0" y="56" xml:space="preserve">        **!!!!!!!!!!!!!*!!!**!**######</text>
+<text x="0" y="70" xml:space="preserve">       !!=!=====;;;;;;;===!=!!!**!***#*</text>
+<text x="0" y="84" xml:space="preserve">      ====;;::::~~~~~~:::;;;===!!!!!!***</text>
+<text x="0" y="98" xml:space="preserve">      ;;;;:~~---,,,,,,--~~~:::;====!!!!!!</text>
+<text x="0" y="112" xml:space="preserve">     :;::~--,...        ..,--~:::;===!=!!=</text>
+<text x="0" y="126" xml:space="preserve">     ::~~-,,.              ..,--:::;;;====</text>
+<text x="0" y="140" xml:space="preserve">     ~~~--,..                .,--~~:;;;;=;</text>
+<text x="0" y="154" xml:space="preserve">      ~---,,......            .,,-~::::;;;</text>
+<text x="0" y="168" xml:space="preserve">      -----,,,,,,;=!       .....,--~~:::::</text>
+<text x="0" y="182" xml:space="preserve">       ,---~~~~:=*##$$$#*=:....,,--~~~~~~~</text>
+<text x="0" y="196" xml:space="preserve">        ,-~~::;=!*#$$@$#*!;~--,-----~~~~-</text>
+<text x="0" y="210" xml:space="preserve">          ,-:;;=!**####**!=:~~---------,</text>
+<text x="0" y="224" xml:space="preserve">            ,~:;=!!!!!==!=;;:~~-----,,</text>
+<text x="0" y="238" xml:space="preserve">               ,~:;;=====;::~~--,,,.</text>
+<text x="0" y="252" xml:space="preserve">                   .,--~---,,...</text>
+</g>
+<g style="animation-delay:-3.4000s">
+<text x="0" y="14" xml:space="preserve">                 @@@@@@@@@@</text>
+<text x="0" y="28" xml:space="preserve">            $$$##$$$$$$$$$$$$$$$</text>
+<text x="0" y="42" xml:space="preserve">         ###*************######$#$$</text>
+<text x="0" y="56" xml:space="preserve">        *!!!!!!!!!!!*!******!****#####</text>
+<text x="0" y="70" xml:space="preserve">      !!=!!============!!=!!!!!******#*</text>
+<text x="0" y="84" xml:space="preserve">      ===;;;::::::::::;;;;;===!!!!!!!***</text>
+<text x="0" y="98" xml:space="preserve">     ;;;::~~~-----------~~:::;;;==!=!!!!!</text>
+<text x="0" y="112" xml:space="preserve">     ;:~~-,,,..      ..,,---~:::;;;===!!==</text>
+<text x="0" y="126" xml:space="preserve">     ~~-,,..              .,---~~::;;;;===</text>
+<text x="0" y="140" xml:space="preserve">     --,,.      ..          ..,,-~~~:;;;;;;</text>
+<text x="0" y="154" xml:space="preserve">      ,,...    ..,:         ....,--~~~:::;:</text>
+<text x="0" y="168" xml:space="preserve">      .,.........;!***    ~.... .,,--~~~::</text>
+<text x="0" y="182" xml:space="preserve">        .,,,,,-~:=*#$@$$*=~... ...,,---~~~</text>
+<text x="0" y="196" xml:space="preserve">         .,,--~:=!*#$$$#*=:,......,,,,---</text>
+<text x="0" y="210" xml:space="preserve">           .,~~;;!****!!==:~-,,,.,,,,,,,</text>
+<text x="0" y="224" xml:space="preserve">              ,-:;=!!!!!=;:~--,,,.....</text>
+<text x="0" y="238" xml:space="preserve">                  ,-~~:::~~--,...</text>
+</g>
+<g style="animation-delay:-3.3333s">
+<text x="0" y="14" xml:space="preserve">                  @@@@@@</text>
+<text x="0" y="28" xml:space="preserve">            $$$$$$$$$$$$$$$$$$$</text>
+<text x="0" y="42" xml:space="preserve">         ####*##############$#$$$$$</text>
+<text x="0" y="56" xml:space="preserve">       **!*!!!!!**!**********########</text>
+<text x="0" y="70" xml:space="preserve">      !!==!!!==!!!!!!!!!!**!!*!*****###</text>
+<text x="0" y="84" xml:space="preserve">     ;===;;;;;;;;;;;;;;=====!!!!!!*!****</text>
+<text x="0" y="98" xml:space="preserve">    ;;::::~:~~~~~~~~~::::::;;====!!!!!!!!</text>
+<text x="0" y="112" xml:space="preserve">    ::~~---,,,,,,,,------~~::::;;=;===!!==</text>
+<text x="0" y="126" xml:space="preserve">    ~--,,..,,....     ..,,,,-~~~:::;;;====;</text>
+<text x="0" y="140" xml:space="preserve">     ,,...   .....         .,,,--~~~:::;;;;</text>
+<text x="0" y="154" xml:space="preserve">     ,..       ...;=       .....,---~~~::::</text>
+<text x="0" y="168" xml:space="preserve">      .       ...-=*#$$##!:.,--...,,--~~~~~</text>
+<text x="0" y="182" xml:space="preserve">           ....,~;!*$$$$*=~...    ..,,----</text>
+<text x="0" y="196" xml:space="preserve">           ..,-~:;!**#**!;~...     ...,,,</text>
+<text x="0" y="210" xml:space="preserve">             .,-~;=!!!!!=;~-...     ....</text>
+<text x="0" y="224" xml:space="preserve">                .,-::;;;::~-,..</text>
+<text x="0" y="238" xml:space="preserve">                       .....</text>
+</g>
+<g style="animation-delay:-3.2667s">
+<text x="0" y="28" xml:space="preserve">             $$$$@@@@@@@@@@$</text>
+<text x="0" y="42" xml:space="preserve">         $$#$#####$$$$$$$$$$$$$$$</text>
+<text x="0" y="56" xml:space="preserve">      ##*#**********#############$$$</text>
+<text x="0" y="70" xml:space="preserve">     *!!!!!!!****!***************#####</text>
+<text x="0" y="84" xml:space="preserve">    =====!=======!!!===!!!!!!!!*!*******</text>
+<text x="0" y="98" xml:space="preserve">    ;;;;;;;;::::::;;;;;======!=!!!!!!!!**</text>
+<text x="0" y="112" xml:space="preserve">   :::::~~~~~~~~~~~~~::::::;;;;=======!!!!</text>
+<text x="0" y="126" xml:space="preserve">   ~~---,,,,,,,,,,,,,,---~~~~~:::;;;;;=====</text>
+<text x="0" y="140" xml:space="preserve">    ,,.......,--..    ..,,,,----~~~::;;;;;;</text>
+<text x="0" y="154" xml:space="preserve">     ..       .,..;!#*     ....,--~-~~:::::</text>
+<text x="0" y="168" xml:space="preserve">               ..-=*#$@$#!~.;:-,.,,,,--~~~~</text>
+<text x="0" y="182" xml:space="preserve">              ..,:=!*###!;-.       ..,,,--</text>
+<text x="0" y="196" xml:space="preserve">             ..,~:;!!*!==;-..        ....</text>
+<text x="0" y="210" xml:space="preserve">               .,-~;====;:-,.</text>
+<text x="0" y="224" xml:space="preserve">                    .,-,-,...</text>
+</g>
+<g style="animation-delay:-3.2000s">
+<text x="0" y="42" xml:space="preserve">           $$$$$$$@@@@@@@@@@$</text>
+<text x="0" y="56" xml:space="preserve">       ##$#$$#######$$$$$$$$$$$$$$</text>
+<text x="0" y="70" xml:space="preserve">     ********##################$###$#</text>
+<text x="0" y="84" xml:space="preserve">    !!!!!!!!!*****************#**######</text>
+<text x="0" y="98" xml:space="preserve">   =====!!=========!!!!!!!!!!*!*!********</text>
+<text x="0" y="112" xml:space="preserve">  :;;;;;;;;;;;;;;;;;========!!=!!!!!!!!!!!</text>
+<text x="0" y="126" xml:space="preserve">  :::~:~~~~::::::::::::::;;;;;;======!==!==</text>
+<text x="0" y="140" xml:space="preserve">   -,-,-,,,,,,,,,,-----~~~~~~::::;;;;;;;;;;</text>
+<text x="0" y="154" xml:space="preserve">   ....       ...,....,,,,,-----~~~~::::::;</text>
+<text x="0" y="168" xml:space="preserve">               ..,;!#$$$#=~....,,,----~~~~~</text>
+<text x="0" y="182" xml:space="preserve">               ..-;=!**!=;-.      ..,,,,-,</text>
+<text x="0" y="196" xml:space="preserve">               ..-~;=!!=;:-.          ...</text>
+<text x="0" y="210" xml:space="preserve">                  .,-~~~~-,.</text>
+</g>
+<g style="animation-delay:-3.1333s">
+<text x="0" y="56" xml:space="preserve">          $$@@@@@@@@@@@@@@@@$</text>
+<text x="0" y="70" xml:space="preserve">      $$$$$$$$$$$$$$$$$$$$$$$$$$$$</text>
+<text x="0" y="84" xml:space="preserve">    ##########################$$$$$$$#</text>
+<text x="0" y="98" xml:space="preserve">   !!*!!*********************###########</text>
+<text x="0" y="112" xml:space="preserve">  =====!!!!!!!!********!!!!!!!**!********</text>
+<text x="0" y="126" xml:space="preserve">  ;=;====;;=============!!!!!!!!!!!!!!!!!!</text>
+<text x="0" y="140" xml:space="preserve">  ::::::::::::::::;;;;;;;;=;;;=============</text>
+<text x="0" y="154" xml:space="preserve">  -------~~~~~~~~~~~~::::~~:::::::;;;;;;;;;</text>
+<text x="0" y="168" xml:space="preserve">   ............,,,,,,,,-----~--~~~~~~:~::~:</text>
+<text x="0" y="182" xml:space="preserve">                .,:;!!*=......,,,,,--,-----</text>
+<text x="0" y="196" xml:space="preserve">                ..,~~::;:~,.         ....</text>
+</g>
+<g style="animation-delay:-3.0667s">
+<text x="0" y="70" xml:space="preserve">             $@@@@@@@@@@@@$</text>
+<text x="0" y="84" xml:space="preserve">       $$$$$$$$$$$$$$$$$@@@$$@$$$$$</text>
+<text x="0" y="98" xml:space="preserve">    #####$$##$$$$$$$$$$$$$$$$$$$$$$$$$#</text>
+<text x="0" y="112" xml:space="preserve">  *******################################</text>
+<text x="0" y="126" xml:space="preserve"> =!!!!!*!!!!!!!!!*************************</text>
+<text x="0" y="140" xml:space="preserve"> ;;==!!!!!!!!!!!!!****!!!!!!!!!!*!!!!!!!!==</text>
+<text x="0" y="154" xml:space="preserve"> :;;;;;;;;;;===================!=========;;</text>
+<text x="0" y="168" xml:space="preserve"> --~~~::::::::::::::::;;;;;;;;;;;;;;;;;;:;:</text>
+<text x="0" y="182" xml:space="preserve">   .,,,,------~~~~~~~~~~~~~~~~~~~~~~~~~~~~-</text>
+<text x="0" y="196" xml:space="preserve">            ............,,,,,,,,,,,,,,,,,</text>
+</g>
+<g style="animation-delay:-3.0000s">
+<text x="0" y="98" xml:space="preserve">        $$$$@@@@@@@@@@@@@@@@@@@@$$$$</text>
+<text x="0" y="112" xml:space="preserve">    #$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$#</text>
+<text x="0" y="126" xml:space="preserve">  *###########$$$$$$$$$$$$$$$$$#########**</text>
+<text x="0" y="140" xml:space="preserve"> !********########################********!</text>
+<text x="0" y="154" xml:space="preserve"> ;===!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!===;</text>
+<text x="0" y="168" xml:space="preserve"> ;;=======!!!!!!!!!!!!!!!!!!!!!!!!=======;;</text>
+<text x="0" y="182" xml:space="preserve"> -::;;;;;;;;;;================;;;;;;;;;;::-</text>
+<text x="0" y="196" xml:space="preserve">  ,--~~::::::::::::::::::::::::::::::~~--,</text>
+<text x="0" y="210" xml:space="preserve">     ...,-------~~~~~~~~~~~~-------,,..</text>
+<text x="0" y="224" xml:space="preserve">              ................</text>
+</g>
+<g style="animation-delay:-2.9333s">
+<text x="0" y="112" xml:space="preserve">             $$$$$$$@@@@@@@@@@@@@@$$$$$</text>
+<text x="0" y="126" xml:space="preserve">     #$$$$$$$@@@@@@@@@@@@@@@@@@@$$$$$$$$#</text>
+<text x="0" y="140" xml:space="preserve">   ###$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$####**!</text>
+<text x="0" y="154" xml:space="preserve">  ***##########$$$$$$$$$$############****!=</text>
+<text x="0" y="168" xml:space="preserve"> =!!********############**************!!!!=</text>
+<text x="0" y="182" xml:space="preserve"> ;==!=!!!!!!**********!!!!!!!!!!!!!!!!===;:</text>
+<text x="0" y="196" xml:space="preserve"> :;;;==!!!!!!!!!!!!!!!!!!!!!!!!====;;;;:~~</text>
+<text x="0" y="210" xml:space="preserve">  -~:;;;;;;;;;;;============;;;;;::::~~-.</text>
+<text x="0" y="224" xml:space="preserve">    ,-~~~:::::::::::::::::::::~~~~--,.</text>
+<text x="0" y="238" xml:space="preserve">        .,,--------------,,,,....</text>
+</g>
+<g style="animation-delay:-2.8667s">
+<text x="0" y="112" xml:space="preserve">                   #$$$$$$##**!#$$$$$$$</text>
+<text x="0" y="126" xml:space="preserve">         #####$$$$$$$#$$$$$$@@@@@@@@@$$$#</text>
+<text x="0" y="140" xml:space="preserve">     #$$$$$$$$$$$@@@@@@@@@@@@@@@@$$$$$$$##</text>
+<text x="0" y="154" xml:space="preserve">   *#$$$$$$$$$$@@@@@@@@@@$@@@$$$$$$$$###**!</text>
+<text x="0" y="168" xml:space="preserve">  !*####$$$$$$$$$$$$$$$$$$$$$$$######****!;</text>
+<text x="0" y="182" xml:space="preserve">  !***###########$$$#############*****!!!;;</text>
+<text x="0" y="196" xml:space="preserve">  ==!!!*******#####************!!!!!==;=;;-</text>
+<text x="0" y="210" xml:space="preserve">  ;==!!!!!!!!!****!!!!!!!!!!!!!!!!====;:~</text>
+<text x="0" y="224" xml:space="preserve">   ~;;====!!!!!!!!!!!!!!!!======;;:::~~,</text>
+<text x="0" y="238" xml:space="preserve">    -~::;;;;;;;;;;;;;;;=;;;;::::~~--,</text>
+<text x="0" y="252" xml:space="preserve">      .,-~~~~~~~~~~~~:::~~~~--,,,.</text>
+<text x="0" y="266" xml:space="preserve">            ..,,,,,,,..,,.</text>
+</g>
+<g style="animation-delay:-2.8000s">
+<text x="0" y="98" xml:space="preserve">                        $$$$$$$$$$$</text>
+<text x="0" y="112" xml:space="preserve">               $@@@@@$$##***!!**$$$$@$$</text>
+<text x="0" y="126" xml:space="preserve">          $$$$$$$$$##*!!=;::*#$$$@@@@@$$#</text>
+<text x="0" y="140" xml:space="preserve">       $$$$##***!!==!!=##$$$@@@@@@@@@$$$##</text>
+<text x="0" y="154" xml:space="preserve">     #$$$$$$$$$$$$$$$$$@@@@@@@@@@@@$$$$##*!</text>
+<text x="0" y="168" xml:space="preserve">   !##$$$$$$$$$$@@@@@@@@@@@@@@$$$$$$$###*!=</text>
+<text x="0" y="182" xml:space="preserve">   !####$$$$$$$$$$$$$$$$$$$$$$$$$$####**!=;</text>
+<text x="0" y="196" xml:space="preserve">  :!!*####$$$$$$$$$$$$$$$$########*****!==:</text>
+<text x="0" y="210" xml:space="preserve">  :=!!*****##################*****!!!!==;~</text>
+<text x="0" y="224" xml:space="preserve">   ;=!=!!!****************!**!*!!====;::-</text>
+<text x="0" y="238" xml:space="preserve">    :;;==!!!!!!!!!!!!!!!!!!!!====;;::~-</text>
+<text x="0" y="252" xml:space="preserve">     -~:;;;;;===============;;:::~~-</text>
+<text x="0" y="266" xml:space="preserve">       ,-~~~::::::;;;::::::~~~--,</text>
+<text x="0" y="280" xml:space="preserve">           ..,,,-------,,,,.</text>
+</g>
+<g style="animation-delay:-2.7333s">
+<text x="0" y="98" xml:space="preserve">                  $$@$$$######$$$$@@$</text>
+<text x="0" y="112" xml:space="preserve">             $@@@@$##**!!==!!**#$$@@@@$#</text>
+<text x="0" y="126" xml:space="preserve">          $@@@$$$#**!*!!;;-~;!#$$$@@@@$$#</text>
+<text x="0" y="140" xml:space="preserve">       #$$@$$$#**====;~~--,*#$$$@@@@@@$$#*</text>
+<text x="0" y="154" xml:space="preserve">      #$$$$$##!=;~;:~,.*##$$$@@@@@@@@$$$##!</text>
+<text x="0" y="168" xml:space="preserve">    =#$$$$$$$$$#$$#$$$$$$@@@@@@@@@$$$$###*=</text>
+<text x="0" y="182" xml:space="preserve">    *#$$$$$$$$$$$$$$@@@@@@@@@@$$$$$$####*!;</text>
+<text x="0" y="196" xml:space="preserve">   ;**##$$$$$$$$$$$$$$$$$$$$$$$$$$##***!==:</text>
+<text x="0" y="210" xml:space="preserve">   :!**#####$$$$$$$$$$$$$$$#######***!!=;:</text>
+<text x="0" y="224" xml:space="preserve">    =!!!***###################****!!!!=;:</text>
+<text x="0" y="238" xml:space="preserve">    :;!!!!!!***************!**!!!!!=;;:-</text>
+<text x="0" y="252" xml:space="preserve">     ~;;=!!!!!*!!!!*!!!!!!!!!====;;:~-</text>
+<text x="0" y="266" xml:space="preserve">      .~:;;=========!!======;;:::~-.</text>
+<text x="0" y="280" xml:space="preserve">         ,-~::::::::;;;:::~:~~-,</text>
+<text x="0" y="294" xml:space="preserve">              .,,,-----,,,.</text>
+</g>
+<g style="animation-delay:-2.6667s">
+<text x="0" y="84" xml:space="preserve">                    $$$$$$$$$$@@@$</text>
+<text x="0" y="98" xml:space="preserve">               $@$$$##*******##$$@@@@$</text>
+<text x="0" y="112" xml:space="preserve">            $@@@$##**!!==;;;=*##$$@@@@$$</text>
+<text x="0" y="126" xml:space="preserve">         #$@@@$$#*!!!=::::~~;!*#$$@@@@@$#</text>
+<text x="0" y="140" xml:space="preserve">        $@@@$$#*!==;:~,...,~=*#$$@@@@@$$$*</text>
+<text x="0" y="154" xml:space="preserve">      *$@@@$$#*!;~:-.     !*#$$$@@@@@$$$#*=</text>
+<text x="0" y="168" xml:space="preserve">     !#$$@@$$$#*=,.    *##$$$$@@@@@$$$$##*=</text>
+<text x="0" y="182" xml:space="preserve">     *$$$$$$$$$$$$$$$$$$$$$@@@@@$$$$$$##*!=</text>
+<text x="0" y="196" xml:space="preserve">    =*#$$$$$$$$$$$$$$$$$$$$$$$$$$$$###**!=:</text>
+<text x="0" y="210" xml:space="preserve">    ;!*##$$$$$$$$$$$$$$$$$$$$$$$#####*!!=;</text>
+<text x="0" y="224" xml:space="preserve">    :=!**#####$$$$$$$$$$$$$#####****!=!=;</text>
+<text x="0" y="238" xml:space="preserve">     ;;=!****#############**#****!!!==;:</text>
+<text x="0" y="252" xml:space="preserve">      ;==!!!!!************!!!**!!!==::-</text>
+<text x="0" y="266" xml:space="preserve">       ~:;==!!!!!!!!!*!!!!!!===;;;:~-</text>
+<text x="0" y="280" xml:space="preserve">         -~::;;;;=======;;=;;::~-,</text>
+<text x="0" y="294" xml:space="preserve">            .--~~~~::::~~~~--,.</text>
+</g>
+<g style="animation-delay:-2.6000s">
+<text x="0" y="70" xml:space="preserve">                        $@@@$$</text>
+<text x="0" y="84" xml:space="preserve">                 $$$$$######$$$@@@@</text>
+<text x="0" y="98" xml:space="preserve">             $$$$##*!!!!!=!!**#$$@@@@$</text>
+<text x="0" y="112" xml:space="preserve">           $$$$$#*!*!!=;=::;=!*#$$$@@@$#</text>
+<text x="0" y="126" xml:space="preserve">         $@@@$##*!!=;:---~~~;!*##$$@@@$$#</text>
+<text x="0" y="140" xml:space="preserve">       !$@@@$$#*==:~,.    .-;!##$$$@@@$$#*</text>
+<text x="0" y="154" xml:space="preserve">      *$$@@@$$#!;~-        =*##$$$$@$$$$#*</text>
+<text x="0" y="168" xml:space="preserve">      #$$@@@@$#*=-       =*##$$$$$$$$$$#**;</text>
+<text x="0" y="182" xml:space="preserve">     !#$$@@@@@$$#*!  **###$$$$$$$$$$$$##*!;</text>
+<text x="0" y="196" xml:space="preserve">     !*#$$$@@@$$$$$$$$$$$$$$$$$$$$$###**!!</text>
+<text x="0" y="210" xml:space="preserve">     ;**#$$$$$$$$$$$$$$$$$$$$$$$$####*!!!;</text>
+<text x="0" y="224" xml:space="preserve">     ;=!*###$$$$$$$$$$$$$$$$$####****!!=;</text>
+<text x="0" y="238" xml:space="preserve">      ;=!**##########$$######*#***!!!!;:</text>
+<text x="0" y="252" xml:space="preserve">      -;==!!!***####***#*****!**!!==;:~</text>
+<text x="0" y="266" xml:space="preserve">        :;=!!!!!!!!!!!!!**!!!!=!=;;:~.</text>
+<text x="0" y="280" xml:space="preserve">         ,~:;====!!!!!==!!===;;;:~,</text>
+<text x="0" y="294" xml:space="preserve">            ,-~:::;;;:::;::~~~-,</text>
+<text x="0" y="308" xml:space="preserve">                  .,,,,,,.</text>
+</g>
+<g style="animation-delay:-2.5333s">
+<text x="0" y="70" xml:space="preserve">                  $$$$$$$$$$@@@@$</text>
+<text x="0" y="84" xml:space="preserve">              $$$$##***!***##$$$@@@$</text>
+<text x="0" y="98" xml:space="preserve">            $$$##*!**!!====!!*##$$$@@$</text>
+<text x="0" y="112" xml:space="preserve">          $$$$#**!!=;;:::;;==!*##$$$$$$#</text>
+<text x="0" y="126" xml:space="preserve">        #$$$$$#*==;:-,...,~:;=!*#$$$$$$$#</text>
+<text x="0" y="140" xml:space="preserve">       #$$$$$##!=:~,      .-;!*##$$$$$$$#!</text>
+<text x="0" y="154" xml:space="preserve">      !#$@@$$$#!;~.        :!*##$$$$$$$##*</text>
+<text x="0" y="168" xml:space="preserve">      *$$@@@@$#*=-        ;!###$$$$$$$$#**</text>
+<text x="0" y="182" xml:space="preserve">     ;*#$@@@@@$$#!:     !*###$$$$$$$$##**!</text>
+<text x="0" y="196" xml:space="preserve">     ;*#$$$@@@@@$$$####$$$$$$$$$$$$####*!;</text>
+<text x="0" y="210" xml:space="preserve">     :!*#$$$$@@@@@$$$$$$$$$$$$$$$####**!=;</text>
+<text x="0" y="224" xml:space="preserve">      ;!*##$$$$$$$$$$$$$$$$$$#####***!!=;</text>
+<text x="0" y="238" xml:space="preserve">      ~;=!**####$$$$$$$#$#####****!*!!=:</text>
+<text x="0" y="252" xml:space="preserve">       ~;!!!!****#######*#***!!**!!=;:~</text>
+<text x="0" y="266" xml:space="preserve">        .:;=!!!!!!!!!!!*!**!!!!==;;:~.</text>
+<text x="0" y="280" xml:space="preserve">          -~:;====!!!!!!==!===;::~,</text>
+<text x="0" y="294" xml:space="preserve">             .-~::;;;;;::;::~~-,</text>
+<text x="0" y="308" xml:space="preserve">                   .,,,,,.</text>
+</g>
+<g style="animation-delay:-2.4667s">
+<text x="0" y="56" xml:space="preserve">                    $@@@@@@@@</text>
+<text x="0" y="70" xml:space="preserve">               $$$$$######$$$$@@@$</text>
+<text x="0" y="84" xml:space="preserve">            #$$##**!!!!!!!!**#$$$$$$#</text>
+<text x="0" y="98" xml:space="preserve">          #$$##**!!===;==!!!!**#$$$$$$*</text>
+<text x="0" y="112" xml:space="preserve">         #$$##*!!=;:~~--~:;==!**#$$$$$$#</text>
+<text x="0" y="126" xml:space="preserve">       !#$$$##*!=;~-.    .-::=!*##$$$$$#*</text>
+<text x="0" y="140" xml:space="preserve">       #$$$$##*=;~,        -:=!*##$$$$$#*</text>
+<text x="0" y="154" xml:space="preserve">      *#$$$$$#*!;-         ~;!*###$$$$##*!</text>
+<text x="0" y="168" xml:space="preserve">      *#$$$$$$#*=-         =!*###$$$####*=</text>
+<text x="0" y="182" xml:space="preserve">     ~!#$$$@@$$$#*:      !**###$$$$####*!;</text>
+<text x="0" y="196" xml:space="preserve">      !*#$$$@@@@$$$########$$$$$$$###**!!;</text>
+<text x="0" y="210" xml:space="preserve">      ;!*#$$$@@@@@@$$$$$$$$$$$$$####**!!=</text>
+<text x="0" y="224" xml:space="preserve">      ;=!*##$$$$$$$@$$$$$$$$$$###****!==~</text>
+<text x="0" y="238" xml:space="preserve">       :==**####$$$$$$$$######****!!!=;~</text>
+<text x="0" y="252" xml:space="preserve">        :=!!****########*****!!!*!!=;:-</text>
+<text x="0" y="266" xml:space="preserve">         ,:==!***!!!*!*!****!!!==;::-</text>
+<text x="0" y="280" xml:space="preserve">           ,~:;;==!!!!!!======;:~~,</text>
+<text x="0" y="294" xml:space="preserve">              .,-~:::::::::~~-,</text>
+</g>
+<g style="animation-delay:-2.4000s">
+<text x="0" y="56" xml:space="preserve">                $$$$$$$$$$$$@@@</text>
+<text x="0" y="70" xml:space="preserve">             $$$###******####$$$$$$</text>
+<text x="0" y="84" xml:space="preserve">          #$###*!**!**!!!!=!*###$$$$#</text>
+<text x="0" y="98" xml:space="preserve">         ####**!!!=;::::;===!!**###$$$*</text>
+<text x="0" y="112" xml:space="preserve">       =####**!==;:~-,,,-~:;==!**###$$#*</text>
+<text x="0" y="126" xml:space="preserve">       #####*!!;:~.       ,~;==!*######*!</text>
+<text x="0" y="140" xml:space="preserve">      *#####**=;~,         ,:;=!*#######!</text>
+<text x="0" y="154" xml:space="preserve">     ;*######*!=~.         ,;=!**######*!</text>
+<text x="0" y="168" xml:space="preserve">     ;*##$$$###*=-         ;=!*#######**!</text>
+<text x="0" y="182" xml:space="preserve">     ;**##$$$$$##*;      ;!**########**!!</text>
+<text x="0" y="196" xml:space="preserve">     :=*##$$$$$@$$$##**##############**==</text>
+<text x="0" y="210" xml:space="preserve">      =!**#$$$@@@@@@@$$$$$$$$$####***!!=:</text>
+<text x="0" y="224" xml:space="preserve">      ~=!!*##$$$$$@@@$$$$$$$####***!!!=:</text>
+<text x="0" y="238" xml:space="preserve">       ~=!!!**##$$$$$$$$$$####*!**!!=;~</text>
+<text x="0" y="252" xml:space="preserve">        -:=!!!******##*******!!!!!=;:-</text>
+<text x="0" y="266" xml:space="preserve">          -:;=!!!!!!!!**!!*!!!==;;:-</text>
+<text x="0" y="280" xml:space="preserve">            .~~;;;=========;;::~-.</text>
+<text x="0" y="294" xml:space="preserve">                .-~~~~:~~~--,.</text>
+</g>
+<g style="animation-delay:-2.3333s">
+<text x="0" y="42" xml:space="preserve">                   @@@@@@@@$</text>
+<text x="0" y="56" xml:space="preserve">              $$$$$######$$$$$$$</text>
+<text x="0" y="70" xml:space="preserve">           #$###**!!!!******###$$$$</text>
+<text x="0" y="84" xml:space="preserve">         ####*!!!!!!===!!!!!!**####$#</text>
+<text x="0" y="98" xml:space="preserve">        ###**!*!=;;:~~~~:;==!!!**#####</text>
+<text x="0" y="112" xml:space="preserve">      =*##***!=;:~-,....,-~:;=!!**#####</text>
+<text x="0" y="126" xml:space="preserve">      ******!=;:~,        .-:;=!!**###**</text>
+<text x="0" y="140" xml:space="preserve">     !******!=;~-          ,~:=!!**##***=</text>
+<text x="0" y="154" xml:space="preserve">     !**##***!=;-          .:;=!********=</text>
+<text x="0" y="168" xml:space="preserve">     =***####**!;-         ;=!*********!=</text>
+<text x="0" y="182" xml:space="preserve">     =!*########**=      :!!***###****!==</text>
+<text x="0" y="196" xml:space="preserve">     ;=!*####$$$$$$###*##########****!!=~</text>
+<text x="0" y="210" xml:space="preserve">      =!!*###$$$@@@@@@$$$$$$#####****!=:</text>
+<text x="0" y="224" xml:space="preserve">      ~;=***###$$$@@@@@$$$$####****!!=:</text>
+<text x="0" y="238" xml:space="preserve">       ,:=!!!**####$$$$$#####*!!!!!=;~</text>
+<text x="0" y="252" xml:space="preserve">         :;=!!!**************!!!=;;:-</text>
+<text x="0" y="266" xml:space="preserve">           ~:;==!!*!*****!!!!==;:~-</text>
+<text x="0" y="280" xml:space="preserve">              ,~::;;;;;;;;;::~-,</text>
+<text x="0" y="294" xml:space="preserve">                   .,,,,,.</text>
+</g>
+<g style="animation-delay:-2.2667s">
+<text x="0" y="42" xml:space="preserve">               $@$$$$$$$$$$$$</text>
+<text x="0" y="56" xml:space="preserve">           $$$$#####****#####$$$$</text>
+<text x="0" y="70" xml:space="preserve">         #####*****************####</text>
+<text x="0" y="84" xml:space="preserve">        ###*****!====;;====!*****####</text>
+<text x="0" y="98" xml:space="preserve">      **#****!!=;;:~~--~~:;;=!!****##*</text>
+<text x="0" y="112" xml:space="preserve">     !*****!!=;:~-,.    .,-~:;=!!******</text>
+<text x="0" y="126" xml:space="preserve">     !****!!=;:~,.        .,~:;=!!*****!</text>
+<text x="0" y="140" xml:space="preserve">    =!****!!=;:-.          .-:;=!!*****!</text>
+<text x="0" y="154" xml:space="preserve">    ;!!***!!=;;~.          .~:;!!!***!!=</text>
+<text x="0" y="168" xml:space="preserve">    ;!!******!!=;,         :==!!*****!!=</text>
+<text x="0" y="182" xml:space="preserve">    ;=!!*********!=      =!!********!!!;</text>
+<text x="0" y="196" xml:space="preserve">     ;=!****#####$$$###########*****!!;:</text>
+<text x="0" y="210" xml:space="preserve">     ~;!!!***##$$$$@@@@@$$$$###**!*!!=:</text>
+<text x="0" y="224" xml:space="preserve">      ~;=!!!**###$$$$$$$$$$###**!!!==:</text>
+<text x="0" y="238" xml:space="preserve">       -:=!!!!***####$$####**!!!!==:-</text>
+<text x="0" y="252" xml:space="preserve">         -~;=!!!!!!!***!!!!!!!!=;:~.</text>
+<text x="0" y="266" xml:space="preserve">           .~:;===!!!!!!!!===;:~-</text>
+<text x="0" y="280" xml:space="preserve">               ,-~~::::::~~-,.</text>
+</g>
+<g style="animation-delay:-2.2000s">
+<text x="0" y="28" xml:space="preserve">                   @@@@</text>
+<text x="0" y="42" xml:space="preserve">             $$$$$$$$$$$$$$$$$</text>
+<text x="0" y="56" xml:space="preserve">          $$####*****!!!****####$</text>
+<text x="0" y="70" xml:space="preserve">        ####***!!!!!!!!!!!!*!!**###</text>
+<text x="0" y="84" xml:space="preserve">      *##*****!!==;;;;;;;;;=!!!!*****</text>
+<text x="0" y="98" xml:space="preserve">     ****!**!==;::~~-----~::;==!!!!**!</text>
+<text x="0" y="112" xml:space="preserve">    !***!!!==;:~--,.     .,-~:;==!!!*!=</text>
+<text x="0" y="126" xml:space="preserve">    !**!!!==;:~-,          .-~:;=!!!!!!</text>
+<text x="0" y="140" xml:space="preserve">   ;!!!!!!=;;~~,           .,~:;==!!!!!</text>
+<text x="0" y="154" xml:space="preserve">   ;!!!!!!==;:~,.          .-~:;==!!!!=</text>
+<text x="0" y="168" xml:space="preserve">   :=!!!!!!=;;;~:         ~~=;;==!!!!!=</text>
+<text x="0" y="182" xml:space="preserve">    ;=!!!!!!!!==!==      !!!*****!!!!=;</text>
+<text x="0" y="196" xml:space="preserve">    :==!!!!!******####$$$$$###***!!!=;:</text>
+<text x="0" y="210" xml:space="preserve">     :;=!!!!!**###$$$@@@@$$$##***!!=;~</text>
+<text x="0" y="224" xml:space="preserve">      :;==!!!***###$$$$$$$$##*!!!!=;~</text>
+<text x="0" y="238" xml:space="preserve">       -:;==!!!!***######******!=;~,</text>
+<text x="0" y="252" xml:space="preserve">         -:;;==!!**********!!=;::,</text>
+<text x="0" y="266" xml:space="preserve">           .-~:;;;========;;:~-</text>
+<text x="0" y="280" xml:space="preserve">                .,------,,.</text>
+</g>
+<g style="animation-delay:-2.1333s">
+<text x="0" y="28" xml:space="preserve">               @@@@@@@@@@@</text>
+<text x="0" y="42" xml:space="preserve">           $$$$$$##########$$$#</text>
+<text x="0" y="56" xml:space="preserve">        #$$###*****!****!!****###</text>
+<text x="0" y="70" xml:space="preserve">       ####******!!=!!!===!!!!!****</text>
+<text x="0" y="84" xml:space="preserve">     *##****!!!==;;;;::::;;;===!!!**</text>
+<text x="0" y="98" xml:space="preserve">    *******!==;;:~---,,,--~~::;==!!!!</text>
+<text x="0" y="112" xml:space="preserve">   !****!!!=;;:~-,.       .,~~:;==!!!=</text>
+<text x="0" y="126" xml:space="preserve">   !!!!!!!==::~-.          ..-~:;;==!=</text>
+<text x="0" y="140" xml:space="preserve">   =!!!!!==;:~-.           .,-~:;;====</text>
+<text x="0" y="154" xml:space="preserve">   =!!!!==;;:~-,.         ..-~~:;=====~</text>
+<text x="0" y="168" xml:space="preserve">   =======;;:::-,         :=~;;;=====;</text>
+<text x="0" y="182" xml:space="preserve">   ;========;=;=;;;     !***!**!!====:</text>
+<text x="0" y="196" xml:space="preserve">   ~;;========!!!!*##$$$$$$$#**!!!==;-</text>
+<text x="0" y="210" xml:space="preserve">    ~:;;====!!!***##$$@@@$$$#**!!!=;~</text>
+<text x="0" y="224" xml:space="preserve">     -:;;;===!!!**###$$$$###**!!=;:,</text>
+<text x="0" y="238" xml:space="preserve">      ,-::;===!!!!**********!!==:-</text>
+<text x="0" y="252" xml:space="preserve">        .-~::;;==!!!!*!!!!!==;:-</text>
+<text x="0" y="266" xml:space="preserve">            ,-~~:;:;;;;;;::-,</text>
+<text x="0" y="280" xml:space="preserve">                  .....</text>
+</g>
+<g style="animation-delay:-2.0667s">
+<text x="0" y="28" xml:space="preserve">              @@@$$$$$$$$$$</text>
+<text x="0" y="42" xml:space="preserve">          $$$$$$########**#####</text>
+<text x="0" y="56" xml:space="preserve">       #$$####***!!***=*!!!!****#</text>
+<text x="0" y="70" xml:space="preserve">      ####****!!!!!==========!!!!**</text>
+<text x="0" y="84" xml:space="preserve">    *##******!!==;;:::::::::;==!!!!!</text>
+<text x="0" y="98" xml:space="preserve">   *******!!!=;:::~-,,,,,---~~:;===!=</text>
+<text x="0" y="112" xml:space="preserve">   ***!!!!==;;:~--.        .,-~:;;===</text>
+<text x="0" y="126" xml:space="preserve">  =!!!!!!==;;~~-,           .,~~:;;==</text>
+<text x="0" y="140" xml:space="preserve">  =!!!!!==;;:~-,           ..,-~:;;;;:</text>
+<text x="0" y="154" xml:space="preserve">  =======;;::~,.          ..,-~:;;;;;</text>
+<text x="0" y="168" xml:space="preserve">  ;======;;::~-,.        ;;;::;;;;;;;</text>
+<text x="0" y="182" xml:space="preserve">  :;====;;;;;::::::    !####**=====;~</text>
+<text x="0" y="196" xml:space="preserve">   :;;;;;;;;;;;===!*#$$@@$$$##*!!=;:</text>
+<text x="0" y="210" xml:space="preserve">   -::;;;;;;;;==!!**#$$$$$$##*!!=;~</text>
+<text x="0" y="224" xml:space="preserve">    -~::;;;;;===!!**#######*!*!=;~</text>
+<text x="0" y="238" xml:space="preserve">      -~:::;;;===!!!!**!!!!!!=;:.</text>
+<text x="0" y="252" xml:space="preserve">        ,-~~::;;;====!!!!=;;:-</text>
+<text x="0" y="266" xml:space="preserve">           .,--~~::::::~~-,</text>
+</g>
+<g style="animation-delay:-2.0000s">
+<text x="0" y="28" xml:space="preserve">            $@@$$$$$$$$$$$$$</text>
+<text x="0" y="42" xml:space="preserve">         $$$$$#$###********#*##</text>
+<text x="0" y="56" xml:space="preserve">       #$$#####**!!*!!!!!!!!!!!**</text>
+<text x="0" y="70" xml:space="preserve">     ######****!!!!=============!!</text>
+<text x="0" y="84" xml:space="preserve">    *##****!!!!!==;::~~~~~::::;;===</text>
+<text x="0" y="98" xml:space="preserve">   ******!*!==;;::~~-,....,,--~:;;==</text>
+<text x="0" y="112" xml:space="preserve">  !****!*!!==;::~-,,        .,-~:;;;</text>
+<text x="0" y="126" xml:space="preserve">  !!!!!!!==;;:~--.           .,-~:;;</text>
+<text x="0" y="140" xml:space="preserve"> =!!!!!===;;:~~,.          ..,--~::;</text>
+<text x="0" y="154" xml:space="preserve"> ========;;:~~-,         ...,-~:::::</text>
+<text x="0" y="168" xml:space="preserve"> ;======;;;::~-,.       ;==:::;;;;::</text>
+<text x="0" y="182" xml:space="preserve"> :;;;=;;;;;:~~~~--:   !#$$##*!===;:-</text>
+<text x="0" y="196" xml:space="preserve">  :;;;;;;;;:::~~:;;!*#$@@@$$#*!!=;~</text>
+<text x="0" y="210" xml:space="preserve">   :::;;;;;:::::;==!*#$$$$$#**!=;-</text>
+<text x="0" y="224" xml:space="preserve">    ~::::::::;;;;==!**###**!*!=:,</text>
+<text x="0" y="238" xml:space="preserve">     -~~~:::::;;;====!!=!=!!;:-</text>
+<text x="0" y="252" xml:space="preserve">       ,--~~~:::;;;=;====;:~.</text>
+<text x="0" y="266" xml:space="preserve">          .,,---~~~~~~~~,</text>
+</g>
+<g style="animation-delay:-1.9333s">
+<text x="0" y="28" xml:space="preserve">            $@@$$$$$$$$$$#$$</text>
+<text x="0" y="42" xml:space="preserve">         $$$$$$####***********</text>
+<text x="0" y="56" xml:space="preserve">      #$$$######**!!!==!=!!!!=!!</text>
+<text x="0" y="70" xml:space="preserve">     #######*****!!!====;;;;;====</text>
+<text x="0" y="84" xml:space="preserve">    *###*****!!=!=;;::~~~~~~~~;;;=</text>
+<text x="0" y="98" xml:space="preserve">   *******!!!!=;;;~~~-,....,,--~:;;</text>
+<text x="0" y="112" xml:space="preserve">  !******!!===;;:~-,..       .,-~:;</text>
+<text x="0" y="126" xml:space="preserve"> =!*!**!!!===;:~~-,          ..-~~:</text>
+<text x="0" y="140" xml:space="preserve"> =!!!!!!!==;::~--.       .....,-~~:</text>
+<text x="0" y="154" xml:space="preserve"> ===!!====;;:~~-,       ~..,--~~::~</text>
+<text x="0" y="168" xml:space="preserve"> ;======;;;::~~-..     ;!*=:;;;;;:~</text>
+<text x="0" y="182" xml:space="preserve"> ;;====;;;:::~--,.-  !#$$$$#*!==;~</text>
+<text x="0" y="196" xml:space="preserve"> ~:;;;;;;;:::~~--~~;!#$$@@$$#*!=:.</text>
+<text x="0" y="210" xml:space="preserve">  ~::::::::::~~~~::=!*##$$#**!=:.</text>
+<text x="0" y="224" xml:space="preserve">   ~~:::::::::::::;==!****!!!;~</text>
+<text x="0" y="238" xml:space="preserve">    ,~~~~~~~::::::;;;====!=;:,</text>
+<text x="0" y="252" xml:space="preserve">      ,--~~~~~~~:::;;;;;;:-.</text>
+<text x="0" y="266" xml:space="preserve">         .,,-----~~~~~-,</text>
+</g>
+<g style="animation-delay:-1.8667s">
+<text x="0" y="14" xml:space="preserve">                 @@@@@@</text>
+<text x="0" y="28" xml:space="preserve">            $@@$$$$$$$######</text>
+<text x="0" y="42" xml:space="preserve">         $$$$$$$####****!!**!*</text>
+<text x="0" y="56" xml:space="preserve">       $$$$######**!!!==!======!</text>
+<text x="0" y="70" xml:space="preserve">     #########***!!=;===;;;;;;:;=</text>
+<text x="0" y="84" xml:space="preserve">    *#####****!!!!=;;::~~~--~~~:;</text>
+<text x="0" y="98" xml:space="preserve">   *********!!!==;;:~~-,.....,-~::</text>
+<text x="0" y="112" xml:space="preserve">  !******!!!!===;;~~-,.      ..,~:</text>
+<text x="0" y="126" xml:space="preserve">  !**!!!*!!===;;:~-,.        ..,-~</text>
+<text x="0" y="140" xml:space="preserve"> =!!!!!!!!===;;:~-,.    ......,-~~</text>
+<text x="0" y="154" xml:space="preserve"> ===!!!!===;;;:~~-.    ~,,,--~~~~~</text>
+<text x="0" y="168" xml:space="preserve"> ;========;;:::~-,    ;****;;;;::</text>
+<text x="0" y="182" xml:space="preserve"> ;;=====;;;;::~--,.  #$$$$$#*!=;~</text>
+<text x="0" y="196" xml:space="preserve"> :;;;;;;;;:::~~--,.-=*#$@$$#*!=~</text>
+<text x="0" y="210" xml:space="preserve">  ::;;;;;::::~~~---~;=*###**==:</text>
+<text x="0" y="224" xml:space="preserve">   ~::::::::~~~~~~~:;==!!!=!;-</text>
+<text x="0" y="238" xml:space="preserve">    -~~~~~~~~~~~~~~::;;===;:.</text>
+<text x="0" y="252" xml:space="preserve">     ,--~~~~~~~~~~~:::;::~.</text>
+<text x="0" y="266" xml:space="preserve">       .,,-------------.</text>
+<text x="0" y="280" xml:space="preserve">            ......</text>
+</g>
+<g style="animation-delay:-1.8000s">
+<text x="0" y="14" xml:space="preserve">                 @@@@@@</text>
+<text x="0" y="28" xml:space="preserve">            $@@$$$$$$$######</text>
+<text x="0" y="42" xml:space="preserve">         #$$$$$$$####***!!!!!*</text>
+<text x="0" y="56" xml:space="preserve">       ##$$$$$####***!!===;;;==</text>
+<text x="0" y="70" xml:space="preserve">      #########****!!==;=;:~:;::</text>
+<text x="0" y="84" xml:space="preserve">     *#######***!!=!=;;:~~----~:</text>
+<text x="0" y="98" xml:space="preserve">    ***#******!*!==;;:~~,..,..,~~</text>
+<text x="0" y="112" xml:space="preserve">   !********!!!===;;~~-.    ...,~</text>
+<text x="0" y="126" xml:space="preserve">  =!*******!!!!=;;:~~,.     ...,-</text>
+<text x="0" y="140" xml:space="preserve">  =!!!!!!!!!!==;;::~,. .......,--</text>
+<text x="0" y="154" xml:space="preserve">  =!!!!!!!!===;;::~-. ~,,----~~~</text>
+<text x="0" y="168" xml:space="preserve">  ==!!=!!====;;:~~-, :*###=;;;:~</text>
+<text x="0" y="182" xml:space="preserve">  ;========;;;;:~~-,*$@@@$$#*=:.</text>
+<text x="0" y="196" xml:space="preserve">  ;;;====;;;;:::~--,.!#$$$#*==-</text>
+<text x="0" y="210" xml:space="preserve">  ::;;;;;;;;:::~~--,-:=****!=~</text>
+<text x="0" y="224" xml:space="preserve">   ~::::::::::~~~----~;===;=~</text>
+<text x="0" y="238" xml:space="preserve">    ~~::::::~~~~~----~:::;;-</text>
+<text x="0" y="252" xml:space="preserve">     -~~~~~~~~~------~~::-</text>
+<text x="0" y="266" xml:space="preserve">       ,--------------,,</text>
+<text x="0" y="280" xml:space="preserve">          .,,,,,,,..</text>
+</g>
+<g style="animation-delay:-1.7333s">
+<text x="0" y="14" xml:space="preserve">                 @@@@@$$</text>
+<text x="0" y="28" xml:space="preserve">             $$@@$$$$$######</text>
+<text x="0" y="42" xml:space="preserve">          #$$$$$$$$$##****!!!</text>
+<text x="0" y="56" xml:space="preserve">         #$$$$$$####**!!!==;;;</text>
+<text x="0" y="70" xml:space="preserve">       *##########***!!==;:::~~</text>
+<text x="0" y="84" xml:space="preserve">      *#########***!!!==::~-,,~</text>
+<text x="0" y="98" xml:space="preserve">     !*######****!!!==;::-,-~.,</text>
+<text x="0" y="112" xml:space="preserve">    =**********!!!===;:~-. .,..-</text>
+<text x="0" y="126" xml:space="preserve">    !!*********!!!=;;:~-.   ..,</text>
+<text x="0" y="140" xml:space="preserve">   ;!!*****!!!!!==;;:~-,.....,-</text>
+<text x="0" y="154" xml:space="preserve">   =!!!!!!!!!!===;;::~,----~~~-</text>
+<text x="0" y="168" xml:space="preserve">   ;==!!!!!!!====;::~-.$##==;:-</text>
+<text x="0" y="182" xml:space="preserve">   ;===========;;;:~-,@@@$#*=:</text>
+<text x="0" y="196" xml:space="preserve">   ;;========;;;;:~~-,*#$$*!=-</text>
+<text x="0" y="210" xml:space="preserve">   ~;;;;;;;;;;;:::~--,,=!*!;:</text>
+<text x="0" y="224" xml:space="preserve">    ::;;;;;;;::::~~--,-~;;::</text>
+<text x="0" y="238" xml:space="preserve">    -~:::::::::~~~~--,-~~:~</text>
+<text x="0" y="252" xml:space="preserve">     -~~~~~~~~~~~~-----~~-</text>
+<text x="0" y="266" xml:space="preserve">       ,---~~~-----,,,,,.</text>
+<text x="0" y="280" xml:space="preserve">         ,,,,,,,,,,...</text>
+</g>
+<g style="animation-delay:-1.6667s">
+<text x="0" y="14" xml:space="preserve">                 $@@@@@$</text>
+<text x="0" y="28" xml:space="preserve">              $$@@$$$$$####</text>
+<text x="0" y="42" xml:space="preserve">            $$$$$$$$$$##**!==</text>
+<text x="0" y="56" xml:space="preserve">          ##$$$$$$$$##**!!=;::</text>
+<text x="0" y="70" xml:space="preserve">         *###$$$####*#*!!=;::~</text>
+<text x="0" y="84" xml:space="preserve">        *##########****!==:~,,</text>
+<text x="0" y="98" xml:space="preserve">       !**#######****!!!;::,~.</text>
+<text x="0" y="112" xml:space="preserve">      =*****##******!===;~-,..</text>
+<text x="0" y="126" xml:space="preserve">      !!*********!!!!=;;:~....</text>
+<text x="0" y="140" xml:space="preserve">     ;!!!******!!!!!==;:~-..,,</text>
+<text x="0" y="154" xml:space="preserve">     =!!!!*!!*!!!!===;:~-,~~~-</text>
+<text x="0" y="168" xml:space="preserve">     ;=!!!!!!!!!!===;;:~-#=;:</text>
+<text x="0" y="182" xml:space="preserve">     ;===!!!!!!===;;;::~,$#!:</text>
+<text x="0" y="196" xml:space="preserve">     ;;==========;;;;:~-.#*=~</text>
+<text x="0" y="210" xml:space="preserve">     :;;;======;;;;::~~-.!=~</text>
+<text x="0" y="224" xml:space="preserve">      ::;;;;;;;;;;::~~-,.::-</text>
+<text x="0" y="238" xml:space="preserve">      ~::::;;;;::::~~--,,-~</text>
+<text x="0" y="252" xml:space="preserve">       ~~:::::::~~~~---,,-</text>
+<text x="0" y="266" xml:space="preserve">        --~~~~~~~~~---,,.</text>
+<text x="0" y="280" xml:space="preserve">         .---------,,,.</text>
+<text x="0" y="294" xml:space="preserve">            .,,,,,..</text>
+</g>
+<g style="animation-delay:-1.6000s">
+<text x="0" y="14" xml:space="preserve">                  @@@@@$$</text>
+<text x="0" y="28" xml:space="preserve">               $$$@@@$$$$##</text>
+<text x="0" y="42" xml:space="preserve">             #$$$$$$$$$$##*!=</text>
+<text x="0" y="56" xml:space="preserve">           !##$$$$$$$####**!;</text>
+<text x="0" y="70" xml:space="preserve">           *###$$$$$###***!=;</text>
+<text x="0" y="84" xml:space="preserve">          **##########***!!=:</text>
+<text x="0" y="98" xml:space="preserve">         !***########***!!=;~</text>
+<text x="0" y="112" xml:space="preserve">        ;!!**#####*#***!!==;-</text>
+<text x="0" y="126" xml:space="preserve">        =!!**********!!!==;:-</text>
+<text x="0" y="140" xml:space="preserve">        =!!!********!!!===;~,</text>
+<text x="0" y="154" xml:space="preserve">        =!!!!*****!!!!===;:~</text>
+<text x="0" y="168" xml:space="preserve">        ;=!!!!!!!!!!!===;;:-</text>
+<text x="0" y="182" xml:space="preserve">       ~;==!!!!!!!!====;;:~-</text>
+<text x="0" y="196" xml:space="preserve">        ;=============;;::~,</text>
+<text x="0" y="210" xml:space="preserve">        :;;==========;;::~--</text>
+<text x="0" y="224" xml:space="preserve">        ~:;;;===;;;;;;::~~-</text>
+<text x="0" y="238" xml:space="preserve">        ~::;;;;;;;;;;:::~-,</text>
+<text x="0" y="252" xml:space="preserve">         -~::::::::::~~~--,</text>
+<text x="0" y="266" xml:space="preserve">          -~~~~:::~~~~---,</text>
+<text x="0" y="280" xml:space="preserve">           ,---~~~-----,,</text>
+<text x="0" y="294" xml:space="preserve">             .,,,,,,,,.</text>
+</g>
+<g style="animation-delay:-1.5333s">
+<text x="0" y="14" xml:space="preserve">                   @@@@@$</text>
+<text x="0" y="28" xml:space="preserve">                $$$@@@@$$$#*</text>
+<text x="0" y="42" xml:space="preserve">              *#$$$$$$$$$##*!</text>
+<text x="0" y="56" xml:space="preserve">             !*#$$$$$$$$$##**=</text>
+<text x="0" y="70" xml:space="preserve">            =**###$$$$$####*!=</text>
+<text x="0" y="84" xml:space="preserve">            !**##########***!=</text>
+<text x="0" y="98" xml:space="preserve">           ;!!**########****!=:</text>
+<text x="0" y="112" xml:space="preserve">           =!*****######***!!=:</text>
+<text x="0" y="126" xml:space="preserve">           ==!!**********!!!=;:</text>
+<text x="0" y="140" xml:space="preserve">          :;=!!!********!!!==;:</text>
+<text x="0" y="154" xml:space="preserve">          :;==!!!!***!!!!!!==;~</text>
+<text x="0" y="168" xml:space="preserve">          :;==!!!!!!!!!!!!==;;~</text>
+<text x="0" y="182" xml:space="preserve">          ~;===!!!!!!!!!!==;;:~</text>
+<text x="0" y="196" xml:space="preserve">          ~:;;====!!!=====;;::,</text>
+<text x="0" y="210" xml:space="preserve">           :;;===========;;;:~</text>
+<text x="0" y="224" xml:space="preserve">           ~::;;;======;;;;:~-</text>
+<text x="0" y="238" xml:space="preserve">           -~::;;;;;;;;;;::~~-</text>
+<text x="0" y="252" xml:space="preserve">            -~::::::::::::~~-</text>
+<text x="0" y="266" xml:space="preserve">            ,-~~~:::::::~~~-,</text>
+<text x="0" y="280" xml:space="preserve">             .,--~~~~~~~--,,</text>
+<text x="0" y="294" xml:space="preserve">               .,,-----,,.</text>
+<text x="0" y="308" xml:space="preserve">                   ....</text>
+</g>
+<g style="animation-delay:-1.4667s">
+<text x="0" y="14" xml:space="preserve">                   $@@@@@</text>
+<text x="0" y="28" xml:space="preserve">                *#$$$@@@$$$#</text>
+<text x="0" y="42" xml:space="preserve">               !##$$$$$$$$$$#*</text>
+<text x="0" y="56" xml:space="preserve">              =**##$$$$$$$$##*!</text>
+<text x="0" y="70" xml:space="preserve">              =!**####$$$$####*!</text>
+<text x="0" y="84" xml:space="preserve">              =!**###########**!</text>
+<text x="0" y="98" xml:space="preserve">             :=!***#########***!=</text>
+<text x="0" y="112" xml:space="preserve">             :=!!****#####****!!=</text>
+<text x="0" y="126" xml:space="preserve">             :;=!!************!!=</text>
+<text x="0" y="140" xml:space="preserve">             :;=!!!!*********!!==:</text>
+<text x="0" y="154" xml:space="preserve">             ~;;==!!*!****!!!!!=;:</text>
+<text x="0" y="168" xml:space="preserve">             ~;;==!!!!!!!!!!!!==;:</text>
+<text x="0" y="182" xml:space="preserve">             ~:;;==!!!!!!!!!!===;~</text>
+<text x="0" y="196" xml:space="preserve">             -::;======!!!=====;:~</text>
+<text x="0" y="210" xml:space="preserve">              ~:;;;===========;;:</text>
+<text x="0" y="224" xml:space="preserve">              -~::;;;;=====;;;;:~</text>
+<text x="0" y="238" xml:space="preserve">              -~:::;;;;;;;;;;::~-</text>
+<text x="0" y="252" xml:space="preserve">               -~~::::::::::::~-</text>
+<text x="0" y="266" xml:space="preserve">               ,--~~~:::::::~~-,</text>
+<text x="0" y="280" xml:space="preserve">                ,,---~~~~~~---,</text>
+<text x="0" y="294" xml:space="preserve">                  ,,,,----,,.</text>
+<text x="0" y="308" xml:space="preserve">                      ...</text>
+</g>
+<g style="animation-delay:-1.4000s">
+<text x="0" y="14" xml:space="preserve">                   $$@@@@@</text>
+<text x="0" y="28" xml:space="preserve">                 ###$$$@@@$$$</text>
+<text x="0" y="42" xml:space="preserve">               =!*##$$$$$$$$$$#</text>
+<text x="0" y="56" xml:space="preserve">               ;=!*###$$$$$$$$##</text>
+<text x="0" y="70" xml:space="preserve">               :=!**#####$$$$###*</text>
+<text x="0" y="84" xml:space="preserve">               :;!!***##########**</text>
+<text x="0" y="98" xml:space="preserve">               ~;=!*****########**=</text>
+<text x="0" y="112" xml:space="preserve">               ~;=!!!*****#####***!;</text>
+<text x="0" y="126" xml:space="preserve">               ,:;=!!!!**********!!=</text>
+<text x="0" y="140" xml:space="preserve">               ,:;;=!!!!!*******!!!=</text>
+<text x="0" y="154" xml:space="preserve">                ~:;==!!!!!!****!!!!=</text>
+<text x="0" y="168" xml:space="preserve">                -:;;==!!!!!!!!!!!!==~</text>
+<text x="0" y="182" xml:space="preserve">                -~:;;===!!!!!!!!===;~</text>
+<text x="0" y="196" xml:space="preserve">                ,~::;;============;;</text>
+<text x="0" y="210" xml:space="preserve">                --~::;;;=========;;:</text>
+<text x="0" y="224" xml:space="preserve">                 -~:::;;;;;;==;;;;:~</text>
+<text x="0" y="238" xml:space="preserve">                 ,-~~:::;;;;;;;;:::-</text>
+<text x="0" y="252" xml:space="preserve">                 ,--~~:::::::::::~-</text>
+<text x="0" y="266" xml:space="preserve">                 .,---~~~~:::~~~--</text>
+<text x="0" y="280" xml:space="preserve">                  .,,----~~~~---,</text>
+<text x="0" y="294" xml:space="preserve">                     .,,,,,,,,.</text>
+</g>
+<g style="animation-delay:-1.3333s">
+<text x="0" y="14" xml:space="preserve">                    $@@@@@@</text>
+<text x="0" y="28" xml:space="preserve">                 *###$$$$@@@$$</text>
+<text x="0" y="42" xml:space="preserve">               =!***###$$$$$$$$#</text>
+<text x="0" y="56" xml:space="preserve">              ::;=!!**###$$$$$$$##</text>
+<text x="0" y="70" xml:space="preserve">              ~::;=!***#####$$$###*</text>
+<text x="0" y="84" xml:space="preserve">              ,,~:;==!***##########*</text>
+<text x="0" y="98" xml:space="preserve">              .~,~;;=!!!***#######**!</text>
+<text x="0" y="112" xml:space="preserve">              ...-::==!!!******#****!=</text>
+<text x="0" y="126" xml:space="preserve">              ....~:;==!!!!*********!!</text>
+<text x="0" y="140" xml:space="preserve">              ,,..-~:;;=!!!!!******!!!;</text>
+<text x="0" y="154" xml:space="preserve">              -~~~,-::;===!!!!*!**!!!=;</text>
+<text x="0" y="168" xml:space="preserve">               :;*#-~:;;===!!!!!!!!!!=;</text>
+<text x="0" y="182" xml:space="preserve">               :!*$,~::;;====!!!!!!===;</text>
+<text x="0" y="196" xml:space="preserve">               -=*#,-~::;;===========;;</text>
+<text x="0" y="210" xml:space="preserve">                :=!.-~~::;;;;======;;;:</text>
+<text x="0" y="224" xml:space="preserve">                -::.,-~~::;;;;;;;;;;::</text>
+<text x="0" y="238" xml:space="preserve">                 ~-,,-~~~::::;;;;::::~</text>
+<text x="0" y="252" xml:space="preserve">                  -,,---~~~::::::::~-</text>
+<text x="0" y="266" xml:space="preserve">                   ,,,,---~~~~~~~~--</text>
+<text x="0" y="280" xml:space="preserve">                    ..,,,--------,.</text>
+<text x="0" y="294" xml:space="preserve">                       ...,,,,,.</text>
+</g>
+<g style="animation-delay:-1.2667s">
+<text x="0" y="14" xml:space="preserve">                    $@@@@@@</text>
+<text x="0" y="28" xml:space="preserve">                #####$$$$$$@@$$</text>
+<text x="0" y="42" xml:space="preserve">               =!!!***###$$$$$$$$#</text>
+<text x="0" y="56" xml:space="preserve">              ;;;==!!***####$$$$$$#*</text>
+<text x="0" y="70" xml:space="preserve">             ~~:::=;=!!***##########*</text>
+<text x="0" y="84" xml:space="preserve">             ~-,-~:;;==!!****########*</text>
+<text x="0" y="98" xml:space="preserve">             ,.~-.-~:;==!!!****######**</text>
+<text x="0" y="112" xml:space="preserve">            -..,. .-~:;;==!************=</text>
+<text x="0" y="126" xml:space="preserve">             ...   .-~:;;=!!!!********!!</text>
+<text x="0" y="140" xml:space="preserve">             -,......-~:;====!!!***!*!!!=</text>
+<text x="0" y="154" xml:space="preserve">             -~~~----,-~:;;==!!!!!!!!!!==</text>
+<text x="0" y="168" xml:space="preserve">             -:;==##$.-~::;;====!!!!!!!=;</text>
+<text x="0" y="182" xml:space="preserve">              :=*#$@@@,-~::;;======!====;</text>
+<text x="0" y="196" xml:space="preserve">              -;!#$$#*,-~~::;;;========;:</text>
+<text x="0" y="210" xml:space="preserve">               ~;!!!=,,--~~::;;;;;;;;;;;~</text>
+<text x="0" y="224" xml:space="preserve">                ::;;~-,--~~::::;;;;;;;::</text>
+<text x="0" y="238" xml:space="preserve">                 ~:~~-,---~~~:::::::::~</text>
+<text x="0" y="252" xml:space="preserve">                  -~-------~~~~~~~~~~~,</text>
+<text x="0" y="266" xml:space="preserve">                   .,,,,,-----~~~----</text>
+<text x="0" y="280" xml:space="preserve">                      ..,,,,,,,,,,,</text>
+</g>
+<g style="animation-delay:-1.2000s">
+<text x="0" y="14" xml:space="preserve">                    $@@@@@@</text>
+<text x="0" y="28" xml:space="preserve">                ######$$$$$$@@$$</text>
+<text x="0" y="42" xml:space="preserve">              *!!!!!***####$$$$$$$#</text>
+<text x="0" y="56" xml:space="preserve">             =;;==;==!!***####$$$$$$*</text>
+<text x="0" y="70" xml:space="preserve">            ;:::::;;;;=!!!**##########</text>
+<text x="0" y="84" xml:space="preserve">            :~---~~~:;;==!!****#######*</text>
+<text x="0" y="98" xml:space="preserve">           :-,..,..-~~:;==!!!!******#***</text>
+<text x="0" y="112" xml:space="preserve">           ~-...    .-~::;==!!!*********!</text>
+<text x="0" y="126" xml:space="preserve">           -,...     .,-::;;=!!!!!******!=</text>
+<text x="0" y="140" xml:space="preserve">           --,....... .,-::;===!!!!!!!!!!=</text>
+<text x="0" y="154" xml:space="preserve">            ~~~------~ .-~::;;==!!!!!!!!!=</text>
+<text x="0" y="168" xml:space="preserve">            ~:;;;=###*: ,-~::;;======!!===</text>
+<text x="0" y="182" xml:space="preserve">            .:=*#$$@@$$*,--~::;;=========;</text>
+<text x="0" y="196" xml:space="preserve">             ~=!*#$$$#!..--~~::;;;;=====;;</text>
+<text x="0" y="210" xml:space="preserve">              ~==****=~-,--~~:::;;;;;;;;;:</text>
+<text x="0" y="224" xml:space="preserve">               ~=;===;~----~~~::::::::::~</text>
+<text x="0" y="238" xml:space="preserve">                ,:;:::~----~~~~~::::::~~</text>
+<text x="0" y="252" xml:space="preserve">                  -~~:~------~~~~~~~~--</text>
+<text x="0" y="266" xml:space="preserve">                    ,---------------,.</text>
+<text x="0" y="280" xml:space="preserve">                        ..,,,,,,,..</text>
+</g>
+<g style="animation-delay:-1.1333s">
+<text x="0" y="14" xml:space="preserve">                     @@@@@@</text>
+<text x="0" y="28" xml:space="preserve">                ######$$$$$$$$$$</text>
+<text x="0" y="42" xml:space="preserve">              *!*!******####$$$$$$$</text>
+<text x="0" y="56" xml:space="preserve">            !========!!!****#####$$$#</text>
+<text x="0" y="70" xml:space="preserve">           ==:;;;;;;;===!=*!***########</text>
+<text x="0" y="84" xml:space="preserve">           ;::~~---~~:;;===!!!****#####*</text>
+<text x="0" y="98" xml:space="preserve">          :~~-,.....,--::;==!!!!*********</text>
+<text x="0" y="112" xml:space="preserve">          :~-,.       ,-~::;;==!!!!******!</text>
+<text x="0" y="126" xml:space="preserve">          ~-,...       .,~~:;;===!!*!!***!</text>
+<text x="0" y="140" xml:space="preserve">          ~~-,......    .,~~:;;==!!!!!!!!!=</text>
+<text x="0" y="154" xml:space="preserve">          ~~~~~--,,,~    .,~~:;;====!!!!!==</text>
+<text x="0" y="168" xml:space="preserve">           ~:;;;;;***;   .,-~::;;;========;</text>
+<text x="0" y="182" xml:space="preserve">           ~:=!*##$@@$#  .,-~~:::;;;=====;;</text>
+<text x="0" y="196" xml:space="preserve">            ~=!*#$$@$#*=-,,--~~::;;;;;;;;;:</text>
+<text x="0" y="210" xml:space="preserve">             ~==!*###*=;~---~~~::::;;;;;::</text>
+<text x="0" y="224" xml:space="preserve">              ~;!!!!!=;;:~~~~~~~::::::::~</text>
+<text x="0" y="238" xml:space="preserve">               .~;;==;;::~~~~~~~~~~~~~~-</text>
+<text x="0" y="252" xml:space="preserve">                 .~:::::~~~~~~~~~~~~--,</text>
+<text x="0" y="266" xml:space="preserve">                    ,,-----------,,,.</text>
+<text x="0" y="280" xml:space="preserve">                          ......</text>
+</g>
+<g style="animation-delay:-1.0667s">
+<text x="0" y="28" xml:space="preserve">                $$##$$$$$$$$$@@$</text>
+<text x="0" y="42" xml:space="preserve">              **********#####$$$$$$</text>
+<text x="0" y="56" xml:space="preserve">            !!==!!=!!=!!!!**#*###$$$$</text>
+<text x="0" y="70" xml:space="preserve">           ====;;;;;;;==!==*!****######</text>
+<text x="0" y="84" xml:space="preserve">          =;:::~~~--~~:;;;==!!!****####*</text>
+<text x="0" y="98" xml:space="preserve">         ;;:~~,,.....,-~~:;;==!!!*!******</text>
+<text x="0" y="112" xml:space="preserve">         ;:~-,..       .,~~:;;===!!*!****!</text>
+<text x="0" y="126" xml:space="preserve">         ::~-..          ,,~~:;;==!!!!*!!!=</text>
+<text x="0" y="140" xml:space="preserve">         :~~-,.....       .-~~:;;==!!!!!!!=</text>
+<text x="0" y="154" xml:space="preserve">         ~::~~--,..~       ,-~~:;;====!!!==</text>
+<text x="0" y="168" xml:space="preserve">         ~::;;;;;!!!;      ,-~~::;;;======;</text>
+<text x="0" y="182" xml:space="preserve">          ~;==!*#$$$$#!  -.,--~:::;;;;===;:</text>
+<text x="0" y="196" xml:space="preserve">          .:=!**#$@@$$#!;~~--~~:::;;;;;;;:~</text>
+<text x="0" y="210" xml:space="preserve">           .:=!!*#$$##*!=;:~~~~::::::::::~</text>
+<text x="0" y="224" xml:space="preserve">             ~;!!!****!==;:::::::::::::~~</text>
+<text x="0" y="238" xml:space="preserve">              ,~;=!===;=;;::::::~~~~~~-,</text>
+<text x="0" y="252" xml:space="preserve">                 ~:;;;;;;:::~~~~~~---,</text>
+<text x="0" y="266" xml:space="preserve">                   .,-~~~~~-----,,.</text>
+</g>
+<g style="animation-delay:-1.0000s">
+<text x="0" y="28" xml:space="preserve">                 $$$$$$$$$$$$@@$</text>
+<text x="0" y="42" xml:space="preserve">             ###*********#####$$$$$</text>
+<text x="0" y="56" xml:space="preserve">           ***!=!!!!=!!!!!***#####$$#</text>
+<text x="0" y="70" xml:space="preserve">          !!=====;;;;;===!!!!*!***#####</text>
+<text x="0" y="84" xml:space="preserve">         ====;;:~~~~~~~:;;;=!!!!*****##*</text>
+<text x="0" y="98" xml:space="preserve">        ==;;::~-,....,,-~~:;;;=!!!*******</text>
+<text x="0" y="112" xml:space="preserve">        ;;;:~-,..      ..,-~~:;===!!!!***!</text>
+<text x="0" y="126" xml:space="preserve">        ;;:~-,.           .--::;;==!!!!!!!</text>
+<text x="0" y="140" xml:space="preserve">        ;::~~-,..          .,-~:;;==!!!!!==</text>
+<text x="0" y="154" xml:space="preserve">        :::::~-,..-         ,-~::;;========</text>
+<text x="0" y="168" xml:space="preserve">        :;;;;;::===;       .,-~~:;;;======;</text>
+<text x="0" y="182" xml:space="preserve">        -:;===!*##$$#*   :----~::;;;;;=;;;:</text>
+<text x="0" y="196" xml:space="preserve">         ~;=!!**#$@@@$#*!=::::::::;;;;;;;:</text>
+<text x="0" y="210" xml:space="preserve">          ~;=!**#$$$$$#*!==;:::::;;;;;::~,</text>
+<text x="0" y="224" xml:space="preserve">           ,:;!!!**###*!!==;;;;:::::::~~,</text>
+<text x="0" y="238" xml:space="preserve">             -:;!!=!!==!===;;;:::::~~~-</text>
+<text x="0" y="252" xml:space="preserve">               .~:;;==;;=;;;::::~~~-,</text>
+<text x="0" y="266" xml:space="preserve">                  .,-~~~~~~~---,,.</text>
+</g>
+<g style="animation-delay:-0.9333s">
+<text x="0" y="28" xml:space="preserve">                 $$$$$$$$$$@@@</text>
+<text x="0" y="42" xml:space="preserve">             ######*****#####$$$$$</text>
+<text x="0" y="56" xml:space="preserve">           #****!!!!!!*!!!!***####$$#</text>
+<text x="0" y="70" xml:space="preserve">          *!!!!!!========!!!!!***#####</text>
+<text x="0" y="84" xml:space="preserve">        !!!!==;;::~~~~~::;===!!*!****##*</text>
+<text x="0" y="98" xml:space="preserve">       ====;;::~-,,..,,--~::;;=!!!*!****!</text>
+<text x="0" y="112" xml:space="preserve">       ===;;:~-,..      .,,-~:;;==!!****!</text>
+<text x="0" y="126" xml:space="preserve">       ==;:::-,.          .,-~::;==!!!!!!=</text>
+<text x="0" y="140" xml:space="preserve">      ~;;;::~-,..           .-~:;;==!!!!!=</text>
+<text x="0" y="154" xml:space="preserve">       ;;;;;:~-,..          .-~~:;;=======</text>
+<text x="0" y="168" xml:space="preserve">       :;;;;;;:;;;;        .,-~::;;======;</text>
+<text x="0" y="182" xml:space="preserve">       :;=====!**##*!    ::~:~::;;;;====;;</text>
+<text x="0" y="196" xml:space="preserve">        :;=!!!*#$$$@@$##*!==;;;;;;;;;;;;:-</text>
+<text x="0" y="210" xml:space="preserve">         :;=!**##$$@@$$#**!!==;;;;;;;;::-</text>
+<text x="0" y="224" xml:space="preserve">          ~;=!!!**######**!!===;;;;;::~-</text>
+<text x="0" y="238" xml:space="preserve">           .~;=!!!!!!!**!!!===;;;:::~-</text>
+<text x="0" y="252" xml:space="preserve">              -:;==!!!!=!==;;;::~~-,</text>
+<text x="0" y="266" xml:space="preserve">                 .-~:::::::~~~--.</text>
+</g>
+<g style="animation-delay:-0.8667s">
+<text x="0" y="28" xml:space="preserve">                  @@@@@@@@@@$</text>
+<text x="0" y="42" xml:space="preserve">             #$$###########$$$$$$</text>
+<text x="0" y="56" xml:space="preserve">           ###***!!**********####$$#</text>
+<text x="0" y="70" xml:space="preserve">         ******!!!======!!!!!!***####</text>
+<text x="0" y="84" xml:space="preserve">        **!!!!==;;:::::::;;==!!*****##*</text>
+<text x="0" y="98" xml:space="preserve">       !!!!==;;:~--,,,,,-~~:;;=!!!!*****</text>
+<text x="0" y="112" xml:space="preserve">      =!!==;::~-,,.      .,-~:;;=!!!!***!</text>
+<text x="0" y="126" xml:space="preserve">      ====;;:~-,.          .--::;=!!!!!!!</text>
+<text x="0" y="140" xml:space="preserve">      ====;;:~-..           .-~:;===!!!!=</text>
+<text x="0" y="154" xml:space="preserve">     :=====;;:-,..         ..-~:;;==!!!!=</text>
+<text x="0" y="168" xml:space="preserve">      ;=====;;:=;:         ~-~::;========</text>
+<text x="0" y="182" xml:space="preserve">      :===!!!!*****!     ;;;;;;=;=======;</text>
+<text x="0" y="196" xml:space="preserve">      -;==!!!**#$$$$$$$##**!!!!=======;;~</text>
+<text x="0" y="210" xml:space="preserve">       ~;=!!!**#$$$@@@$$##**!!!======;:~</text>
+<text x="0" y="224" xml:space="preserve">        -:;=!!!**##$$$$###**!!!===;;;:-</text>
+<text x="0" y="238" xml:space="preserve">          -:;=!**********!!!!!==;;;:~,</text>
+<text x="0" y="252" xml:space="preserve">            ,~;==!***!!!!!!==;;;:~-.</text>
+<text x="0" y="266" xml:space="preserve">               ,-:::;;;;;;;::~~,.</text>
+<text x="0" y="280" xml:space="preserve">                     .....</text>
+</g>
+<g style="animation-delay:-0.8000s">
+<text x="0" y="28" xml:space="preserve">                     @@@@</text>
+<text x="0" y="42" xml:space="preserve">              $$$$$$$$$$$$$$$$$</text>
+<text x="0" y="56" xml:space="preserve">           $$####***********###$$$</text>
+<text x="0" y="70" xml:space="preserve">         ###*****!!!!!!!!*******####</text>
+<text x="0" y="84" xml:space="preserve">       ****!**!!==;;;;;;;;==!!*****##*</text>
+<text x="0" y="98" xml:space="preserve">      !***!!!==;:~~------~~:;==!!!*****</text>
+<text x="0" y="112" xml:space="preserve">     =!*!!!!=;:~-,..     .,-~;;=!!!****!</text>
+<text x="0" y="126" xml:space="preserve">     !!!!!==;:~-.          ,,~:;==!!!*!!</text>
+<text x="0" y="140" xml:space="preserve">     !!!!!==;:-,.           ,~:;;=!!!!!!;</text>
+<text x="0" y="154" xml:space="preserve">     =!!!!==;:~-.          .,-:;;=!!!!!!;</text>
+<text x="0" y="168" xml:space="preserve">     =!!!!!!!!;;;~         ~~:;;==!!!!!=:</text>
+<text x="0" y="182" xml:space="preserve">     ;=!!!!!*****!!      ====!!!!!!!!!==</text>
+<text x="0" y="196" xml:space="preserve">     ~;=!!!***###$$$$$#####*****!!!!!==:</text>
+<text x="0" y="210" xml:space="preserve">      :;=!!!**##$$$@@@@$$$###***!!!!=;:</text>
+<text x="0" y="224" xml:space="preserve">       ~;=!!***###$$$$$$$###**!!!==;;:</text>
+<text x="0" y="238" xml:space="preserve">        ,:;=!******######***!*!!==;:-</text>
+<text x="0" y="252" xml:space="preserve">          .~:==!!***!!!!***!!==;:~-</text>
+<text x="0" y="266" xml:space="preserve">             ,~:;;;======;;;::~-.</text>
+<text x="0" y="280" xml:space="preserve">                 .,----~--,,</text>
+</g>
+<g style="animation-delay:-0.7333s">
+<text x="0" y="42" xml:space="preserve">               $@$$$$$$$$$@@$</text>
+<text x="0" y="56" xml:space="preserve">           $$$$###********###$$$#</text>
+<text x="0" y="70" xml:space="preserve">         #####**!!!!!!!!!!!!!*#####</text>
+<text x="0" y="84" xml:space="preserve">       ####**!!!!==========!!!!**###</text>
+<text x="0" y="98" xml:space="preserve">      *##***!!==;::~~~~~~::;==!!***#**</text>
+<text x="0" y="112" xml:space="preserve">     *******!=;:~-,..  ..,-~:;=!******!</text>
+<text x="0" y="126" xml:space="preserve">    =*****!!=;:~,         .,~:;=!!****!</text>
+<text x="0" y="140" xml:space="preserve">    !!****!!=;:-.          .-:;=!!****!=</text>
+<text x="0" y="154" xml:space="preserve">    =!!***!!!=:~.          .~:=!!****!!=</text>
+<text x="0" y="168" xml:space="preserve">    =!!*****!!==:         ,;=!!!*****!=;</text>
+<text x="0" y="182" xml:space="preserve">    ;=!!********!!;      =!*********!!=:</text>
+<text x="0" y="196" xml:space="preserve">    :=!!****#############$######****!!;</text>
+<text x="0" y="210" xml:space="preserve">     :=!!****###$$$$@@@@@@$$$##****!=;:</text>
+<text x="0" y="224" xml:space="preserve">      :;=!****###$$$$$@@$$$###****!=;~</text>
+<text x="0" y="238" xml:space="preserve">       ~:==!**!***#########**!!*!==:-</text>
+<text x="0" y="252" xml:space="preserve">         ~:==!!!!!!!!!!!!!!!!!==;:-</text>
+<text x="0" y="266" xml:space="preserve">           -~:;===!!!!!!!!===::~,</text>
+<text x="0" y="280" xml:space="preserve">              .--~::::::~:~-,</text>
+</g>
+<g style="animation-delay:-0.6667s">
+<text x="0" y="42" xml:space="preserve">                 @@@@@@@@</text>
+<text x="0" y="56" xml:space="preserve">            $$$$$#########$$$$</text>
+<text x="0" y="70" xml:space="preserve">         $$$$###***!****!!**###$#</text>
+<text x="0" y="84" xml:space="preserve">       #$####****!!=====!!!*!!*####</text>
+<text x="0" y="98" xml:space="preserve">      #####**!!!=;;::~~::;==!!***###</text>
+<text x="0" y="112" xml:space="preserve">     #####**!!=;:~-,....,-~:;=!!**##*!</text>
+<text x="0" y="126" xml:space="preserve">    **###**!!=;:-.        ,~:;=!******</text>
+<text x="0" y="140" xml:space="preserve">   =**##***!!=:~,          -:;=!******=</text>
+<text x="0" y="154" xml:space="preserve">   =!*******!=;~.          -:==***#***!</text>
+<text x="0" y="168" xml:space="preserve">   =!********!!=:         -=!**#####*!=</text>
+<text x="0" y="182" xml:space="preserve">   ;!*****###***!=:      =**#######**!=</text>
+<text x="0" y="196" xml:space="preserve">   :=!****############*#$$$$$$$$###*!!;</text>
+<text x="0" y="210" xml:space="preserve">    ;=!!***####$$$$$$$@@@@@$$$$###*!!;</text>
+<text x="0" y="224" xml:space="preserve">     ;=!!!***####$$$$$@@@$$$$###**!==~</text>
+<text x="0" y="238" xml:space="preserve">      ~;=!!**!**#####$$$$$###**!!!=;,</text>
+<text x="0" y="252" xml:space="preserve">       -~;=!!!!!!!***********!!!=;~</text>
+<text x="0" y="266" xml:space="preserve">         ,~:;==!!!!**!!*!*!!!=;:~</text>
+<text x="0" y="280" xml:space="preserve">            ,-~::;;;;;;;;;;:~-</text>
+<text x="0" y="294" xml:space="preserve">                 ..,,,,,.</text>
+</g>
+<g style="animation-delay:-0.6000s">
+<text x="0" y="56" xml:space="preserve">             @@@$$$$$$$$$$$$</text>
+<text x="0" y="70" xml:space="preserve">         $$$$$$##*********##$$$</text>
+<text x="0" y="84" xml:space="preserve">       $$$$$##**!!!!!!!!!****###$*</text>
+<text x="0" y="98" xml:space="preserve">     *$$$$###*!!===;;::;;=!!!**####</text>
+<text x="0" y="112" xml:space="preserve">    *#$$###**!==;:~-,,,,-~:;!!**####=</text>
+<text x="0" y="126" xml:space="preserve">   !#######*!!;:~,.      ,~:=!!*#####</text>
+<text x="0" y="140" xml:space="preserve">   !*######*!=;:,         ,~;=**#####*</text>
+<text x="0" y="154" xml:space="preserve">   !*######**!=:-         .~=!*######*:</text>
+<text x="0" y="168" xml:space="preserve">   !*########*!=;         -=**#$$$$##*=</text>
+<text x="0" y="182" xml:space="preserve">   !!*#########**!;      ;*##$$$$$##*!;</text>
+<text x="0" y="196" xml:space="preserve">   =!!**##############*##$$$@$$$$$##*=:</text>
+<text x="0" y="210" xml:space="preserve">   :=!****####$$$$$$$$$@@@@@@$$$$##*!=</text>
+<text x="0" y="224" xml:space="preserve">    :==!****####$$$$$$$@@@$$$$$##**!=~</text>
+<text x="0" y="238" xml:space="preserve">     :;=!!!****####$$$$$$$$###**!!!;~</text>
+<text x="0" y="252" xml:space="preserve">      -:;=!!**!!***####******!!!!=:-</text>
+<text x="0" y="266" xml:space="preserve">        -:;;==!!!*!!!**!!!!!!==;:-</text>
+<text x="0" y="280" xml:space="preserve">          .-~::;;==========;:~-.</text>
+<text x="0" y="294" xml:space="preserve">              .,-~~~~~~~~-,.</text>
+</g>
+<g style="animation-delay:-0.5333s">
+<text x="0" y="56" xml:space="preserve">               @@@@@@@@$</text>
+<text x="0" y="70" xml:space="preserve">          $@@$$$$########$$$$</text>
+<text x="0" y="84" xml:space="preserve">       $$$$$$###**!==*!!*!*##$$#</text>
+<text x="0" y="98" xml:space="preserve">     #$$$$$$#**!========!!***##$$#</text>
+<text x="0" y="112" xml:space="preserve">    #$$$$$$##*==;;:~---:;==!!*###$#</text>
+<text x="0" y="126" xml:space="preserve">   *#$$$$$##*!=;:-,    .,~;=!*###$$#!</text>
+<text x="0" y="140" xml:space="preserve">   *#$$$$$##*!=:-        ,~;=*##$$$$#</text>
+<text x="0" y="154" xml:space="preserve">  !*##$$$$###*!;-         -;!*#$$$$$#!</text>
+<text x="0" y="168" xml:space="preserve">  =**##$$$$###*!=         -!*#$$$$$$#*</text>
+<text x="0" y="182" xml:space="preserve">  =***##$$$$$###**=      ;*#$$$@@$$$#*~</text>
+<text x="0" y="196" xml:space="preserve">  ;=**####$$$$$$$########$$@@@@@$$$#*!</text>
+<text x="0" y="210" xml:space="preserve">   =!!**#####$$$$$$$$$$$@@@@@@@$$$#*!=</text>
+<text x="0" y="224" xml:space="preserve">   ~=!*!***####$$$$$$$$$$$@$$$$$##*!!;</text>
+<text x="0" y="238" xml:space="preserve">    ~;=!**!***#####$$$$$$$$$$###**!!;</text>
+<text x="0" y="252" xml:space="preserve">     -:;=!!!**!***##*######*****!=;:</text>
+<text x="0" y="266" xml:space="preserve">       -::==!!!!!*!*!!!*!!!!*!!=;:-</text>
+<text x="0" y="280" xml:space="preserve">         ,~~:;====!==!!!!!==;;:~.</text>
+<text x="0" y="294" xml:space="preserve">             ,-~~:::::::::~--</text>
+</g>
+<g style="animation-delay:-0.4667s">
+<text x="0" y="70" xml:space="preserve">           @@@@@$$$$$$$$$$</text>
+<text x="0" y="84" xml:space="preserve">        $@@@$$$##*******##$$$$</text>
+<text x="0" y="98" xml:space="preserve">     *$$@@$$$#*!!=!=!!!*!**##$$$</text>
+<text x="0" y="112" xml:space="preserve">    #$$$$$$##*!=;;;:::;;=!!**#$$$$</text>
+<text x="0" y="126" xml:space="preserve">   *$$$$$$$##*!;~--...,~:;=!*##$$$$#</text>
+<text x="0" y="140" xml:space="preserve">  !#$$$$$$$##*=:-.      ,~;=!##$$$$$*</text>
+<text x="0" y="154" xml:space="preserve">  !##$$$$$$$##*=:        .~;!#$$$@$$#*</text>
+<text x="0" y="168" xml:space="preserve">  !*#$$$$$$$$##**;        -!*$$@@@@$$*</text>
+<text x="0" y="182" xml:space="preserve">  !*###$$$$$$$$$##*!     ~*#$$@@@@$$#*;</text>
+<text x="0" y="196" xml:space="preserve">  =!**###$$$$$$$$$$$#####$$$@@@@@$$$#!;</text>
+<text x="0" y="210" xml:space="preserve">  :=!***###$$$$$$$$$$$$$$$@@@@@$$$$#*!:</text>
+<text x="0" y="224" xml:space="preserve">   ;=!!!*#####$$$$$$$$$$$$$$$$$$$#**!;</text>
+<text x="0" y="238" xml:space="preserve">    :;=!*****######$$$$$$$$$####**!=;~</text>
+<text x="0" y="252" xml:space="preserve">     -:;!!!!!*****##########**!!!=!;~</text>
+<text x="0" y="266" xml:space="preserve">      .~;;==!!*!!***!!!!*!!!!!!!==:,</text>
+<text x="0" y="280" xml:space="preserve">         -~:;;====!!!!!!!!!!==;:~.</text>
+<text x="0" y="294" xml:space="preserve">            ,-~:::;;::;;;:::~-,</text>
+<text x="0" y="308" xml:space="preserve">                 ..,,,,..</text>
+</g>
+<g style="animation-delay:-0.4000s">
+<text x="0" y="70" xml:space="preserve">               $@@@$</text>
+<text x="0" y="84" xml:space="preserve">         @@@@$$$$#####$$$$$</text>
+<text x="0" y="98" xml:space="preserve">      $@@@@$$##*!!==!!!!*##$$$$</text>
+<text x="0" y="112" xml:space="preserve">    $$@@@@$$#*!=;:;====!!!*#$$$$$</text>
+<text x="0" y="126" xml:space="preserve">   #$$@@@$$$#*!;~~~---~;=!=*#$$@@@$</text>
+<text x="0" y="140" xml:space="preserve">  *#$$$@@$$$##*=-.    .-~;=!*#$$@@@$!</text>
+<text x="0" y="154" xml:space="preserve">  *#$$$$@$$$$$#*=        -;;!#$$@@@$$!</text>
+<text x="0" y="168" xml:space="preserve"> ;*##$$$$$$$$$$##*=       -=*#$$@@@$$#</text>
+<text x="0" y="182" xml:space="preserve"> ;!*###$$$$$$$$$$$###*!  **#$$$@@@@$$#!</text>
+<text x="0" y="196" xml:space="preserve">  =!*###$$$$$$$$$$$$$$$$$$$$$$@@@$$$#*!</text>
+<text x="0" y="210" xml:space="preserve">  ;!!**####$$$$$$$$$$$$$$$$$$$$$$$$#*!;</text>
+<text x="0" y="224" xml:space="preserve">   ;=!!***#####$$$$$$$$$$$$$$$$####*!=:</text>
+<text x="0" y="238" xml:space="preserve">    :==!!*!***########$$########***!=;</text>
+<text x="0" y="252" xml:space="preserve">     ~:;==!!!********#*********!!!==;-</text>
+<text x="0" y="266" xml:space="preserve">      .~:;==!!!!!!!!!!*!!!!!!!!!!=;:</text>
+<text x="0" y="280" xml:space="preserve">         ,~::;;====!!===!!!===;;:~,</text>
+<text x="0" y="294" xml:space="preserve">            ,--~:::;;;:::::::~-,</text>
+<text x="0" y="308" xml:space="preserve">                  ..,,,,..</text>
+</g>
+<g style="animation-delay:-0.3333s">
+<text x="0" y="84" xml:space="preserve">          $@@@$$$$$$$$$#</text>
+<text x="0" y="98" xml:space="preserve">      $@@@@$$###******#$$$$@$</text>
+<text x="0" y="112" xml:space="preserve">    #$@@@@$$#*!==;:;=!!**##$@@@$</text>
+<text x="0" y="126" xml:space="preserve">   #$$@@@@$$#*!;:~::;;;!!!*##$@@@@#</text>
+<text x="0" y="140" xml:space="preserve">  *$$$@@@@$$$#*!~,...,-:;==!*#$$@@@$</text>
+<text x="0" y="154" xml:space="preserve"> =*#$$$@@@@@$$$#*!     .-:~;!##$$@@$$#</text>
+<text x="0" y="168" xml:space="preserve"> =*##$$$$@@@@@$$$$##*    .,=*##$$@@$$#*</text>
+<text x="0" y="182" xml:space="preserve"> ;!*###$$$$$@@@@@$$$$$$$$#$$$$$$$$$$$#*</text>
+<text x="0" y="196" xml:space="preserve"> ;=!**###$$$$$$$$$$$$$$$$$$$$$$$$$$$##*;</text>
+<text x="0" y="210" xml:space="preserve">  ;=!!**####$$$$$$$$$$$$$$$$$$$$$$$##*!;</text>
+<text x="0" y="224" xml:space="preserve">   :=!!!****#####$$$$$$$$$$$$$$$###**!=:</text>
+<text x="0" y="238" xml:space="preserve">    ~;==!!******###############****!==;</text>
+<text x="0" y="252" xml:space="preserve">     -~:===!!*!**!!************!!!!==:</text>
+<text x="0" y="266" xml:space="preserve">       -~::;;===!!!!!!!!!!!!!!!===;;~</text>
+<text x="0" y="280" xml:space="preserve">          ,~~:;:;;==;======;;;;::~-</text>
+<text x="0" y="294" xml:space="preserve">             .,--~~~~::::::~~--,</text>
+<text x="0" y="308" xml:space="preserve">                     ..</text>
+</g>
+<g style="animation-delay:-0.2667s">
+<text x="0" y="98" xml:space="preserve">       $@@$$$$######$$$@$$</text>
+<text x="0" y="112" xml:space="preserve">    #$@@@@$$#*!!===!!**##$$@@@$</text>
+<text x="0" y="126" xml:space="preserve">   #$@@@@@$$##!;~~;;=!!*!###$$@@@$</text>
+<text x="0" y="140" xml:space="preserve">  ##$$@@@@@@$$##*,-~~:=!!==!*##$$$@$*</text>
+<text x="0" y="154" xml:space="preserve"> !*##$$@@@@@@@@$$$$#*.-~:;:;=!*#$$$$$$</text>
+<text x="0" y="168" xml:space="preserve"> =*###$$$$@@@@@@@@@$$$$$$$#$$$$$$$$$$$#</text>
+<text x="0" y="182" xml:space="preserve"> ;!*####$$$$$$@@@@@@@@@@@$$$$$$$$$$$$##*</text>
+<text x="0" y="196" xml:space="preserve"> :;=!*#####$$$$$$$$$$$$$$$$$$$$$$$$$##*!;</text>
+<text x="0" y="210" xml:space="preserve">  :;==*****######$$$$$$$$$$$$$$$$###***!;</text>
+<text x="0" y="224" xml:space="preserve">   :;=!!!******#################*****!!=</text>
+<text x="0" y="238" xml:space="preserve">    -:;==!!!!********************!!!!==:</text>
+<text x="0" y="252" xml:space="preserve">      -~:;;==!!!!!!!!!!!!!*!!!!!!!==;:~</text>
+<text x="0" y="266" xml:space="preserve">        ,-~::;;;========!!======;;::-.</text>
+<text x="0" y="280" xml:space="preserve">           .,--~::::::;;;;:::::~~-,</text>
+<text x="0" y="294" xml:space="preserve">                 .,,,-----,,,,.</text>
+</g>
+<g style="animation-delay:-0.2000s">
+<text x="0" y="98" xml:space="preserve">         $$$$$$$$$$$</text>
+<text x="0" y="112" xml:space="preserve">     $$@$$$##*!!!**##$$$@@@@$</text>
+<text x="0" y="126" xml:space="preserve">   #$$@@@@@$$$#!~:;=!!*##$$$$$$$$$</text>
+<text x="0" y="140" xml:space="preserve">  ##$$$@@@@@@@@@$$$##=!!!!!!***##$$$$</text>
+<text x="0" y="154" xml:space="preserve"> !*##$$$$$@@@@@@@@@@@$$$$$$$$$$$$$$$$$#</text>
+<text x="0" y="168" xml:space="preserve"> =**###$$$$$$$@@@@@@@@@@@@@@$$$$$$$$$$##!</text>
+<text x="0" y="182" xml:space="preserve"> ==!***####$$$$$$$$$$$$$$$$$$$$$$$$$####*</text>
+<text x="0" y="196" xml:space="preserve"> :==!*!***#####$###$$$$$$$$$$$$######***!:</text>
+<text x="0" y="210" xml:space="preserve">  ~;=!!!!!******##################****!!=:</text>
+<text x="0" y="224" xml:space="preserve">   -:;;;=!!!!*!*******************!!!!==;</text>
+<text x="0" y="238" xml:space="preserve">     -~:;;;===!=!!!!!!!!!!!!!!!!!!===;;:</text>
+<text x="0" y="252" xml:space="preserve">       .,~~::;;;;================;;::~-</text>
+<text x="0" y="266" xml:space="preserve">           ,---~~:::::::;;;;:::~~~--,</text>
+<text x="0" y="280" xml:space="preserve">                ..,-,,--------,,.</text>
+</g>
+<g style="animation-delay:-0.1333s">
+<text x="0" y="112" xml:space="preserve">     $$$$$$$#!**##$$$@@$$</text>
+<text x="0" y="126" xml:space="preserve">   #$$$@@@@@@@@@@$$$$$#$$$$$$######</text>
+<text x="0" y="140" xml:space="preserve"> =###$$$$$$@@@@@@@@@@@@@@@@@$$$$$$$$$$#</text>
+<text x="0" y="154" xml:space="preserve"> !**###$$$$$$$$$@@@@@@@@@@@@@$$$$$$$$$$#*</text>
+<text x="0" y="168" xml:space="preserve"> =!!****#####$$$$$$$$$$$$$$$$$$$$$$$####*!</text>
+<text x="0" y="182" xml:space="preserve"> ;;!!!!***################$$##########***!</text>
+<text x="0" y="196" xml:space="preserve">  ;;====**!*********###*****####*****!!!==</text>
+<text x="0" y="210" xml:space="preserve">   ~:;=====!!!*******!!!!!!!!!!!!!!!!!!!=;</text>
+<text x="0" y="224" xml:space="preserve">    ,-::;;;;========!!!!!!!!!!!=======;;:</text>
+<text x="0" y="238" xml:space="preserve">       ,--~~::;;;;;;;;===;;;;;;;;;;:::~-</text>
+<text x="0" y="252" xml:space="preserve">           ,,----~~~~:::::~~~~~~~~--,</text>
+<text x="0" y="266" xml:space="preserve">                  ..,,,,,,,,....</text>
+</g>
+<g style="animation-delay:-0.0667s">
+<text x="0" y="112" xml:space="preserve">     $$$$$@@@@@@@@@@@@@@@$$$$$$#</text>
+<text x="0" y="126" xml:space="preserve">   ##$$$$$$$@@@@@@@@@@@@@@@@@@@$$$$$$$#</text>
+<text x="0" y="140" xml:space="preserve"> !**#####$$$$$$$$$$$$$$$$$$$$$$$$$$$$$###</text>
+<text x="0" y="154" xml:space="preserve"> !!***################$$$$$$$$#########***=</text>
+<text x="0" y="168" xml:space="preserve"> ===!!!******#####################******!!=</text>
+<text x="0" y="182" xml:space="preserve"> :;===!!!!!!!!!*******!!!!********!!!!====;</text>
+<text x="0" y="196" xml:space="preserve">  ~::;;=======!!!!!!!!!!!!!!!!!!!!!!====;::</text>
+<text x="0" y="210" xml:space="preserve">   .--~~:::;;;;;;==============;;;;;;;:::-</text>
+<text x="0" y="224" xml:space="preserve">      .,,--~~~:::::::::::::::::::~~~~~-,</text>
+<text x="0" y="238" xml:space="preserve">           ..,,,,,,,------------,,,..</text>
+</g>
+</svg>
